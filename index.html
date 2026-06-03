@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>RANKUP Academy | بهترین آکادمی آنلاین ایران</title>
+<meta name="description" content="RANKUP Academy - بهترین دوره‌های آموزشی از پایه هفتم تا دوازدهم و کنکور. تیزهوشان، سالیانه، شب امتحان و دوره‌های پیشرفته با بهترین اساتید ایران."/>
+<meta name="keywords" content="دوره آموزشی کنکور, آموزش ریاضی دهم, آموزش فیزیک یازدهم, تیزهوشان سمپاد, شب امتحان, RANKUP Academy, رنک آپ"/>
+<meta name="author" content="RANKUP Academy"/>
+<meta property="og:title" content="RANKUP Academy | بهترین آکادمی آنلاین ایران"/>
+<meta property="og:description" content="دوره‌های تخصصی از هفتم تا کنکور — سالیانه، پیشرفته، شب امتحان"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="fa_IR"/>
+<meta name="robots" content="index,follow"/>
+<link rel="canonical" href="https://rankupacademy.ir/"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+/* ===== THEMES ===== */
+:root{
+  --bg:#f0f4ff;--surface:#ffffff;--card:#ffffff;
+  --p:#2563eb;--p2:#ec4899;--p3:#06b6d4;
+  --text:#0f172a;--muted:#64748b;--border:#e2e8f0;
+  --shadow:rgba(37,99,235,.12);
+  --grad:linear-gradient(135deg,#2563eb,#ec4899);
+  --nav:rgba(255,255,255,.85);
+  --input:#f8fafc;
+}
+body.t-dark{--bg:#080808;--surface:#111;--card:#181818;--p:#ffd700;--p2:#ff2222;--p3:#ff6600;--text:#f0f0f0;--muted:#888;--border:#2a2a2a;--shadow:rgba(255,215,0,.1);--grad:linear-gradient(135deg,#ffd700,#ff2222);--nav:rgba(8,8,8,.9);--input:#1a1a1a}
+body.t-focus{--bg:#f8fafc;--surface:#f8fafc;--card:#e2e8f0;--p:#3b82f6;--p2:#22c55e;--p3:#0ea5e9;--text:#0f172a;--muted:#64748b;--border:#cbd5e1;--shadow:rgba(59,130,246,.1);--grad:linear-gradient(135deg,#3b82f6,#22c55e);--nav:rgba(248,250,252,.9);--input:#fff}
+body.t-exam{--bg:#fff7ed;--surface:#fff7ed;--card:#fed7aa;--p:#dc2626;--p2:#f59e0b;--p3:#2563eb;--text:#7c2d12;--muted:#92400e;--border:#fdba74;--shadow:rgba(220,38,38,.1);--grad:linear-gradient(135deg,#dc2626,#f59e0b);--nav:rgba(255,247,237,.9);--input:#fff}
+body.t-energy{--bg:#fff7ed;--surface:#fff7ed;--card:#ffe4e6;--p:#e11d48;--p2:#f97316;--p3:#facc15;--text:#881337;--muted:#9f1239;--border:#fda4af;--shadow:rgba(225,29,72,.12);--grad:linear-gradient(135deg,#e11d48,#f97316);--nav:rgba(255,247,237,.9);--input:#fff}
+
+html{scroll-behavior:smooth}
+body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;cursor:none;transition:background .35s,color .35s}
+
+/* BG PARTICLES */
+.bg-anim{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg-orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.14;animation:orbF 16s ease-in-out infinite}
+.bg-orb:nth-child(1){width:600px;height:600px;background:var(--p);top:-150px;right:-100px;animation-delay:0s}
+.bg-orb:nth-child(2){width:500px;height:500px;background:var(--p2);bottom:-100px;left:-100px;animation-delay:-6s}
+.bg-orb:nth-child(3){width:350px;height:350px;background:var(--p3);top:45%;left:35%;animation-delay:-11s}
+@keyframes orbF{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,-50px) scale(1.08)}66%{transform:translate(-30px,30px) scale(.94)}}
+.grid-lines{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:55px 55px;opacity:.3;transition:opacity .3s}
+
+/* CURSOR */
+#cur{width:16px;height:16px;border:2px solid var(--p);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s,border-radius .2s,border-color .2s,background .2s;box-shadow:0 0 8px var(--shadow)}
+#cur2{width:6px;height:6px;background:var(--p);border-radius:50%;position:fixed;pointer-events:none;z-index:10000;transform:translate(-50%,-50%)}
+body.ch-card #cur{width:52px;height:52px;border-radius:12px;border-color:var(--p2);background:rgba(0,0,0,.04);box-shadow:0 0 20px var(--shadow)}
+body.ch-btn #cur{width:32px;height:32px;border-color:var(--p3);background:rgba(0,0,0,.03)}
+body.ch-link #cur{width:28px;height:28px;border-radius:50%;border-color:var(--p);transform:translate(-50%,-50%) rotate(45deg)}
+
+/* SCROLL */
+.scroll-p{position:fixed;top:0;left:0;height:3px;background:var(--grad);z-index:999;transition:width .08s}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:500;padding:.85rem 2.5rem;display:flex;align-items:center;justify-content:space-between;background:var(--nav);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);transition:all .35s}
+.logo{font-size:1.25rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;cursor:pointer;letter-spacing:-1px}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--muted);font-size:.85rem;font-weight:500;cursor:pointer;transition:color .2s;text-decoration:none}
+.nav-links a:hover{color:var(--p)}
+.nav-r{display:flex;align-items:center;gap:.8rem}
+.theme-btns{display:flex;gap:.35rem}
+.tb{width:20px;height:20px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:transform .2s,border-color .2s;flex-shrink:0}
+.tb:hover{transform:scale(1.3)}
+.tb.on{border-color:var(--text)}
+.tb[data-t="main"]{background:linear-gradient(135deg,#2563eb,#ec4899)}
+.tb[data-t="dark"]{background:linear-gradient(135deg,#111,#ffd700)}
+.tb[data-t="focus"]{background:linear-gradient(135deg,#3b82f6,#22c55e)}
+.tb[data-t="exam"]{background:linear-gradient(135deg,#dc2626,#f59e0b)}
+.tb[data-t="energy"]{background:linear-gradient(135deg,#e11d48,#facc15)}
+.nb{padding:.5rem 1.1rem;border-radius:8px;font-size:.82rem;font-weight:700;font-family:inherit;cursor:pointer;transition:all .2s;border:none}
+.nb-o{background:transparent;border:1.5px solid var(--border);color:var(--text)}
+.nb-o:hover{border-color:var(--p);color:var(--p)}
+.nb-s{background:var(--p);color:#fff}
+.nb-s:hover{transform:translateY(-2px);box-shadow:0 8px 20px var(--shadow)}
+
+/* PAGES */
+.page{display:none;position:relative;z-index:1;min-height:100vh}
+.page.active{display:block}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7rem 1.5rem 4rem;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem 1rem;border-radius:100px;border:1.5px solid var(--border);font-size:.75rem;font-weight:700;color:var(--p);background:rgba(255,255,255,.5);margin-bottom:1.8rem;animation:fu .7s ease both;backdrop-filter:blur(4px)}
+.badge-dot{width:6px;height:6px;background:var(--p);border-radius:50%;animation:pulse 2s infinite}
+.hero h1{font-size:clamp(2.6rem,7vw,5.5rem);font-weight:900;line-height:1.06;letter-spacing:-3px;margin-bottom:1.4rem;animation:fu .8s ease .1s both}
+.hero h1 .g{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:1.05rem;color:var(--muted);max-width:520px;line-height:1.85;margin-bottom:2.5rem;animation:fu .8s ease .2s both}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;animation:fu .8s ease .3s both}
+.bp{padding:.85rem 2.2rem;border-radius:10px;font-size:.95rem;font-weight:700;font-family:inherit;cursor:pointer;border:none;background:var(--p);color:#fff;transition:all .25s}
+.bp:hover{transform:translateY(-3px);box-shadow:0 14px 32px var(--shadow)}
+.bo{padding:.85rem 2.2rem;border-radius:10px;font-size:.95rem;font-weight:700;font-family:inherit;cursor:pointer;border:2px solid var(--border);background:transparent;color:var(--text);transition:all .25s}
+.bo:hover{border-color:var(--p);color:var(--p)}
+.hero-stats{display:flex;gap:3rem;margin-top:4rem;flex-wrap:wrap;justify-content:center;animation:fu .8s ease .4s both}
+.stat{text-align:center}
+.sn{font-size:2.1rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sl{font-size:.78rem;color:var(--muted);margin-top:.2rem}
+@keyframes fu{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+
+/* MARQUEE */
+.mq{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:.8rem 0;background:var(--surface)}
+.mq-track{display:flex;gap:2.5rem;white-space:nowrap;animation:mq 28s linear infinite}
+.mq-item{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+.mq-item::after{content:" ✦ "}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTION */
+.sec{padding:5rem 2rem}
+.si{max-width:1100px;margin:0 auto}
+.stag{font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--p);margin-bottom:.7rem}
+.sh{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;letter-spacing:-1.5px;margin-bottom:.8rem}
+.sh span{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.ssub{color:var(--muted);font-size:.92rem;line-height:1.8}
+
+/* GRADE CARDS */
+.g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1.1rem}
+.g-card{background:var(--card);border:1.5px solid var(--border);border-radius:16px;padding:1.6rem 1rem;text-align:center;cursor:pointer;transition:all .3s;position:relative;overflow:hidden}
+.g-card::after{content:'';position:absolute;inset:0;background:var(--grad);opacity:0;transition:opacity .3s}
+.g-card:hover{transform:translateY(-6px) scale(1.02);border-color:var(--p);box-shadow:0 16px 40px var(--shadow)}
+.g-card:hover::after{opacity:.06}
+.g-icon{font-size:2.2rem;margin-bottom:.7rem;display:block}
+.g-name{font-size:.92rem;font-weight:800}
+.g-sub{font-size:.72rem;color:var(--muted);margin-top:.2rem}
+.g-badge{position:absolute;top:.6rem;left:.6rem;background:var(--p);color:#fff;font-size:.6rem;font-weight:700;padding:.15rem .5rem;border-radius:5px}
+
+/* TYPE CARDS */
+.t-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.2rem}
+.t-card{background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:1.8rem;text-align:center;cursor:pointer;transition:all .3s}
+.t-card:hover{transform:translateY(-5px);border-color:var(--p);box-shadow:0 12px 30px var(--shadow)}
+.tc-ico{font-size:2.3rem;margin-bottom:.7rem}
+.tc-n{font-size:.95rem;font-weight:800;margin-bottom:.3rem}
+.tc-c{font-size:.75rem;color:var(--muted)}
+
+/* COURSE CARDS */
+.c-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.c-card{background:var(--card);border:1.5px solid var(--border);border-radius:16px;overflow:hidden;cursor:pointer;transition:all .3s}
+.c-card:hover{transform:translateY(-6px);border-color:var(--p);box-shadow:0 18px 45px var(--shadow)}
+.c-img{height:150px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative;overflow:hidden}
+.c-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,var(--card))}
+.c-body{padding:1.2rem}
+.c-tag{font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--p2);margin-bottom:.4rem}
+.c-name{font-size:.95rem;font-weight:800;line-height:1.35;margin-bottom:.6rem}
+.c-meta{display:flex;gap:.8rem;font-size:.75rem;color:var(--muted);margin-bottom:.9rem}
+.c-foot{display:flex;align-items:center;justify-content:space-between}
+.c-price{font-size:1rem;font-weight:900;color:var(--p)}
+.c-price .old{font-size:.75rem;color:var(--muted);text-decoration:line-through;display:block;font-weight:400}
+.c-btn{background:rgba(0,0,0,.06);border:1.5px solid var(--border);border-radius:8px;padding:.4rem .85rem;font-size:.75rem;font-weight:700;font-family:inherit;cursor:pointer;color:var(--text);transition:all .2s}
+.c-btn:hover{background:var(--p);color:#fff;border-color:var(--p)}
+
+/* BREADCRUMB */
+.bc{display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--muted);margin-bottom:1.5rem;flex-wrap:wrap}
+.bc span{cursor:pointer;transition:color .2s}
+.bc span:hover{color:var(--p)}
+.bc .sep{color:var(--border)}
+
+/* DETAIL PAGE */
+.det-grid{display:grid;grid-template-columns:1fr 350px;gap:2.5rem;align-items:start}
+.det-img{height:260px;display:flex;align-items:center;justify-content:center;font-size:7rem;background:var(--card);border:1.5px solid var(--border);border-radius:16px;margin-bottom:1.5rem;position:relative;overflow:hidden}
+.det-img::before{content:'';position:absolute;inset:0;background:var(--grad);opacity:.07}
+.det-title{font-size:1.8rem;font-weight:900;letter-spacing:-1px;margin-bottom:.8rem;line-height:1.2}
+.det-meta{display:flex;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:var(--muted);margin-bottom:1.5rem}
+.det-tabs{display:flex;border-bottom:1.5px solid var(--border);margin-bottom:1.5rem}
+.dtb{padding:.65rem 1.2rem;font-size:.86rem;font-weight:700;color:var(--muted);cursor:pointer;border:none;background:none;font-family:inherit;border-bottom:2.5px solid transparent;margin-bottom:-1.5px;transition:all .2s}
+.dtb.on{color:var(--p);border-bottom-color:var(--p)}
+.dtc{display:none}.dtc.on{display:block}
+.dtc p{color:var(--muted);line-height:1.9;font-size:.9rem}
+.syl-item{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:.8rem 1rem;display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem;font-size:.86rem}
+.syl-t{display:flex;align-items:center;gap:.5rem}
+.syl-t::before{content:'▶';font-size:.5rem;color:var(--p)}
+.syl-d{color:var(--muted);font-size:.78rem}
+.rv-card{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:1.1rem;margin-bottom:.9rem}
+.rv-stars{color:#fbbf24;font-size:.82rem;margin-bottom:.4rem}
+.rv-txt{font-size:.86rem;color:var(--muted);line-height:1.75;margin-bottom:.7rem}
+.rv-auth{display:flex;align-items:center;gap:.6rem;font-size:.8rem}
+.rv-av{width:32px;height:32px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+
+/* PURCHASE BOX */
+.pbox{background:var(--card);border:1.5px solid var(--border);border-radius:16px;padding:1.7rem;position:sticky;top:5.5rem}
+.pb-price{font-size:1.85rem;font-weight:900;color:var(--p);margin-bottom:.2rem}
+.pb-old{font-size:.88rem;color:var(--muted);text-decoration:line-through;margin-bottom:.5rem}
+.pb-disc{display:inline-block;background:rgba(220,38,38,.1);color:#dc2626;font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:5px;margin-bottom:1.1rem}
+.pbb{width:100%;padding:.88rem;border-radius:9px;font-size:.92rem;font-weight:700;font-family:inherit;cursor:pointer;transition:all .25s;margin-bottom:.5rem;border:none}
+.pbb-b{background:var(--p);color:#fff}
+.pbb-b:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--shadow)}
+.pbb-c{background:transparent;border:1.5px solid var(--border);color:var(--text)}
+.pbb-c:hover{border-color:var(--p);color:var(--p)}
+.pb-inc{margin-top:1.1rem;display:flex;flex-direction:column;gap:.45rem}
+.pbi{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:var(--muted)}
+.pbi::before{content:'✓';color:#22c55e;font-weight:900;flex-shrink:0}
+.pb-g{margin-top:1.1rem;text-align:center;font-size:.75rem;color:var(--muted);padding-top:.9rem;border-top:1px solid var(--border)}
+
+/* MISC */
+.back-btn{display:inline-flex;align-items:center;gap:.4rem;background:none;border:none;color:var(--muted);font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;margin-bottom:1.4rem;padding:0;transition:color .2s}
+.back-btn:hover{color:var(--p)}
+.pw{padding:7rem 2rem 4rem;max-width:1150px;margin:0 auto}
+.toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(80px);background:var(--p);color:#fff;padding:.7rem 1.7rem;border-radius:100px;font-weight:700;font-size:.86rem;z-index:1000;transition:transform .4s cubic-bezier(.34,1.56,.64,1);white-space:nowrap;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* FEATURES */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.4rem}
+.feat-card{background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:1.7rem;text-align:center;transition:all .3s}
+.feat-card:hover{transform:translateY(-4px);border-color:var(--p);box-shadow:0 10px 25px var(--shadow)}
+.feat-ico{font-size:2.2rem;margin-bottom:.7rem}
+.feat-t{font-size:.95rem;font-weight:800;margin-bottom:.4rem}
+.feat-d{font-size:.82rem;color:var(--muted);line-height:1.7}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);background:var(--surface);padding:2.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;position:relative;z-index:1}
+.fl{font-size:1.1rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.fls{display:flex;gap:1.8rem;flex-wrap:wrap}
+.fls a{color:var(--muted);text-decoration:none;font-size:.82rem;transition:color .2s;cursor:pointer}
+.fls a:hover{color:var(--p)}
+.fc{font-size:.76rem;color:var(--muted)}
+
+/* ===== AUTH ===== */
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:7rem 1.5rem 3rem}
+.auth-box{background:var(--card);border:1.5px solid var(--border);border-radius:20px;padding:2.5rem;width:100%;max-width:440px;position:relative;overflow:hidden}
+.auth-box::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad)}
+.auth-title{font-size:1.5rem;font-weight:900;letter-spacing:-1px;margin-bottom:.4rem;text-align:center}
+.auth-sub{font-size:.85rem;color:var(--muted);text-align:center;margin-bottom:2rem}
+.auth-steps{display:flex;gap:0;margin-bottom:2rem;border-bottom:1.5px solid var(--border)}
+.as{flex:1;text-align:center;padding:.6rem;font-size:.78rem;font-weight:600;color:var(--muted);border-bottom:2.5px solid transparent;margin-bottom:-1.5px;transition:all .2s}
+.as.on{color:var(--p);border-bottom-color:var(--p)}
+.as.done{color:#22c55e;border-bottom-color:#22c55e}
+.auth-step{display:none}.auth-step.on{display:block}
+.fg{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.fl2{font-size:.8rem;font-weight:600;color:var(--muted)}
+.fi{background:var(--input);border:1.5px solid var(--border);border-radius:9px;padding:.72rem 1rem;color:var(--text);font-family:inherit;font-size:.9rem;outline:none;transition:border-color .2s;width:100%}
+.fi:focus{border-color:var(--p)}
+.fi::placeholder{color:var(--muted)}
+.fb{width:100%;padding:.88rem;background:var(--p);color:#fff;border:none;border-radius:9px;font-size:.95rem;font-weight:700;font-family:inherit;cursor:pointer;transition:all .25s;margin-top:.5rem}
+.fb:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--shadow)}
+.fb:disabled{opacity:.5;cursor:not-allowed;transform:none}
+/* OTP */
+.otp-grid{display:flex;gap:.6rem;justify-content:center;margin-bottom:1.2rem;direction:ltr}
+.otp-inp{width:48px;height:56px;text-align:center;font-size:1.5rem;font-weight:700;background:var(--input);border:1.5px solid var(--border);border-radius:10px;color:var(--text);font-family:inherit;outline:none;transition:border-color .2s}
+.otp-inp:focus{border-color:var(--p);box-shadow:0 0 0 3px var(--shadow)}
+.otp-timer{text-align:center;font-size:.82rem;color:var(--muted);margin-bottom:1rem}
+.otp-timer span{color:var(--p);font-weight:700}
+/* biometric */
+.bio-wrap{text-align:center;padding:1rem 0}
+.bio-icon{font-size:4rem;margin-bottom:1rem;animation:bioP 2s ease-in-out infinite}
+@keyframes bioP{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.bio-ring{width:100px;height:100px;border:3px solid var(--border);border-radius:50%;margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;font-size:2.5rem;position:relative}
+.bio-ring::before{content:'';position:absolute;inset:-6px;border:3px solid var(--p);border-radius:50%;border-top-color:transparent;animation:spin 1.5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bio-ring.done{border-color:var(--p)}
+.bio-ring.done::before{display:none}
+.bio-methods{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.bio-m{background:var(--surface);border:1.5px solid var(--border);border-radius:10px;padding:1rem;cursor:pointer;text-align:center;transition:all .2s;font-size:.82rem;font-weight:600}
+.bio-m:hover{border-color:var(--p);background:var(--card)}
+.bio-m .bmi{font-size:1.6rem;display:block;margin-bottom:.3rem}
+.captcha-wrap{background:var(--surface);border:1.5px solid var(--border);border-radius:10px;padding:1.2rem;margin-bottom:1rem;text-align:center}
+.captcha-q{font-size:1.1rem;font-weight:700;margin-bottom:.8rem;letter-spacing:2px}
+.captcha-q span{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-size:1.4rem}
+.captcha-opts{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+.cap-opt{padding:.5rem 1.1rem;border:1.5px solid var(--border);border-radius:8px;cursor:pointer;font-weight:700;font-size:.9rem;transition:all .2s;background:var(--card)}
+.cap-opt:hover,.cap-opt.sel{border-color:var(--p);color:var(--p);background:rgba(37,99,235,.06)}
+.auth-or{display:flex;align-items:center;gap:.8rem;margin:1.2rem 0;color:var(--muted);font-size:.82rem}
+.auth-or::before,.auth-or::after{content:'';flex:1;height:1px;background:var(--border)}
+.social-btns{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.soc-btn{padding:.7rem;border:1.5px solid var(--border);border-radius:9px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.82rem;font-weight:600;background:var(--card);color:var(--text);transition:all .2s;font-family:inherit}
+.soc-btn:hover{border-color:var(--p)}
+.strength-bar{height:4px;background:var(--border);border-radius:100px;margin-top:.4rem;overflow:hidden}
+.strength-fill{height:100%;border-radius:100px;transition:width .3s,background .3s}
+.strength-txt{font-size:.72rem;margin-top:.2rem;height:.9rem}
+
+/* ===== DASHBOARD ===== */
+.dash-layout{display:grid;grid-template-columns:240px 1fr;gap:1.5rem;max-width:1150px;margin:0 auto;padding-top:1rem}
+.dash-side{position:sticky;top:5.5rem;align-self:start}
+.dp-card{background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:1.4rem;text-align:center;margin-bottom:1rem}
+.dp-av{width:68px;height:68px;border-radius:50%;background:var(--grad);margin:0 auto .9rem;display:flex;align-items:center;justify-content:center;font-size:1.8rem}
+.dp-name{font-size:.95rem;font-weight:800;margin-bottom:.2rem}
+.dp-email{font-size:.75rem;color:var(--muted);margin-bottom:.7rem}
+.dp-badge{display:inline-block;font-size:.7rem;font-weight:700;padding:.2rem .7rem;border-radius:100px;background:rgba(37,99,235,.1);color:var(--p)}
+.dash-menu{background:var(--card);border:1.5px solid var(--border);border-radius:13px;overflow:hidden}
+.dm-i{display:flex;align-items:center;gap:.7rem;padding:.82rem 1.1rem;font-size:.86rem;font-weight:600;cursor:pointer;color:var(--muted);transition:all .2s;border-bottom:1px solid var(--border)}
+.dm-i:last-child{border-bottom:none}
+.dm-i:hover,.dm-i.on{background:rgba(0,0,0,.04);color:var(--p)}
+.dash-c{}
+.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.4rem}
+.dsc{background:var(--card);border:1.5px solid var(--border);border-radius:11px;padding:1.1rem;text-align:center}
+.dsc-n{font-size:1.55rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.dsc-l{font-size:.73rem;color:var(--muted);margin-top:.2rem}
+.ec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin-bottom:1.4rem}
+.ec{background:var(--card);border:1.5px solid var(--border);border-radius:13px;overflow:hidden;transition:border-color .2s}
+.ec:hover{border-color:var(--p)}
+.ec-th{height:85px;display:flex;align-items:center;justify-content:center;font-size:2.3rem}
+.ec-b{padding:.9rem}
+.ec-nm{font-size:.85rem;font-weight:700;margin-bottom:.55rem;line-height:1.3}
+.pb2{background:var(--border);border-radius:100px;height:5px;margin-bottom:.3rem;overflow:hidden}
+.pf{height:100%;border-radius:100px;background:var(--grad)}
+.pt{display:flex;justify-content:space-between;font-size:.7rem;color:var(--muted);margin-bottom:.55rem}
+.cont-b{width:100%;padding:.52rem;background:rgba(0,0,0,.05);border:1.5px solid var(--border);border-radius:7px;font-size:.76rem;font-weight:700;font-family:inherit;cursor:pointer;color:var(--text);transition:all .2s}
+.cont-b:hover{background:var(--p);color:#fff;border-color:var(--p)}
+.empty-s{text-align:center;padding:3rem;color:var(--muted)}
+.es-i{font-size:3.5rem;margin-bottom:1rem;opacity:.5}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.cert-c{background:linear-gradient(135deg,var(--surface),var(--card));border:1.5px solid var(--border);border-radius:13px;padding:1.4rem;text-align:center;transition:border-color .2s}
+.cert-c:hover{border-color:var(--p)}
+.cert-ico{font-size:2.3rem;margin-bottom:.65rem}
+.cert-n{font-size:.88rem;font-weight:700;margin-bottom:.3rem}
+.cert-d{font-size:.72rem;color:var(--muted);margin-bottom:.9rem}
+.cert-dl{background:rgba(0,0,0,.06);border:1.5px solid var(--border);border-radius:7px;padding:.42rem .85rem;font-size:.76rem;font-weight:700;font-family:inherit;cursor:pointer;color:var(--text);transition:all .2s}
+.cert-dl:hover{background:var(--p);color:#fff;border-color:var(--p)}
+.act-list{display:flex;flex-direction:column;gap:.65rem}
+.act-i{background:var(--card);border:1.5px solid var(--border);border-radius:11px;padding:.85rem 1rem;display:flex;align-items:center;gap:.75rem;font-size:.83rem}
+.act-ic{font-size:1rem;width:32px;height:32px;background:var(--surface);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.act-t{flex:1;color:var(--muted)}
+.act-t strong{color:var(--text)}
+.act-tm{font-size:.7rem;color:var(--muted);white-space:nowrap}
+.sett-box{background:var(--card);border:1.5px solid var(--border);border-radius:13px;padding:1.4rem;margin-bottom:1.1rem}
+.sett-t{font-size:.9rem;font-weight:700;margin-bottom:1.1rem;padding-bottom:.7rem;border-bottom:1px solid var(--border)}
+.nr{display:flex;align-items:center;justify-content:space-between;padding:.65rem 0;border-bottom:1px solid var(--border);font-size:.86rem}
+.nr:last-child{border-bottom:none}
+.tog{width:40px;height:22px;background:var(--border);border-radius:100px;cursor:pointer;position:relative;transition:background .25s;flex-shrink:0}
+.tog.on{background:var(--p)}
+.tog::after{content:'';width:16px;height:16px;background:#fff;border-radius:50%;position:absolute;top:3px;right:3px;transition:transform .25s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tog.on::after{transform:translateX(-18px)}
+.ds-title{font-size:.98rem;font-weight:800;margin-bottom:.9rem;display:flex;align-items:center;justify-content:space-between}
+
+/* ===== PAYMENT ===== */
+.pay-grid{display:grid;grid-template-columns:1fr 310px;gap:2rem;align-items:start}
+.pay-card{background:var(--card);border:2px solid var(--p);border-radius:18px;padding:1.8rem;margin-bottom:1.4rem;position:relative;overflow:hidden}
+.pay-card::before{content:'';position:absolute;top:-30px;left:-30px;width:160px;height:160px;background:var(--p);opacity:.07;border-radius:50%;filter:blur(25px)}
+.card-num{font-size:1.35rem;font-weight:700;letter-spacing:4px;margin:1rem 0;color:var(--p);direction:ltr;text-align:center}
+.card-hold{font-size:.86rem;color:var(--muted);text-align:center}
+.card-bank{font-size:.95rem;font-weight:700;text-align:center;margin-top:.2rem}
+.upload-zone{background:var(--surface);border:2px dashed var(--border);border-radius:13px;padding:2.2rem;text-align:center;cursor:pointer;transition:all .3s;margin-bottom:.9rem}
+.upload-zone:hover,.upload-zone.drag{border-color:var(--p);background:rgba(0,0,0,.02)}
+.uz-ico{font-size:2.7rem;margin-bottom:.7rem}
+.uz-t{font-size:.88rem;font-weight:600;color:var(--muted)}
+.uz-s{font-size:.75rem;color:var(--muted);margin-top:.2rem}
+.rec-prev{display:none;background:var(--card);border:1.5px solid var(--border);border-radius:11px;padding:.9rem;margin-bottom:.9rem;align-items:center;gap:.9rem}
+.rp-nm{font-size:.82rem;font-weight:700}
+.rp-sz{font-size:.72rem;color:var(--muted)}
+.rp-del{background:none;border:none;cursor:pointer;color:#ef4444;font-size:1rem;margin-right:auto}
+.ord-side{background:var(--card);border:1.5px solid var(--border);border-radius:14px;padding:1.4rem;position:sticky;top:5.5rem}
+.os-t{font-weight:700;margin-bottom:.9rem;padding-bottom:.7rem;border-bottom:1px solid var(--border)}
+.os-i{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.75rem;font-size:.83rem;gap:.4rem}
+.os-in{color:var(--muted);flex:1}
+.os-ip{font-weight:700;white-space:nowrap}
+.os-tot{display:flex;justify-content:space-between;font-weight:900;font-size:1.05rem;margin-top:.9rem;padding-top:.7rem;border-top:1.5px solid var(--border)}
+.os-tp{color:var(--p)}
+.coupon-row{display:flex;gap:.5rem;margin-top:1rem}
+.coup-i{flex:1;background:var(--input);border:1.5px solid var(--border);border-radius:8px;padding:.6rem .85rem;color:var(--text);font-family:inherit;font-size:.83rem;outline:none}
+.coup-i:focus{border-color:var(--p)}
+.coup-b{padding:.6rem .95rem;background:rgba(0,0,0,.06);border:1.5px solid var(--border);border-radius:8px;font-size:.78rem;font-weight:700;font-family:inherit;cursor:pointer;color:var(--text);transition:all .2s;white-space:nowrap}
+.coup-b:hover{background:var(--p);color:#fff;border-color:var(--p)}
+.pay-btn{width:100%;margin-top:1.4rem;padding:.95rem;background:var(--p);color:#fff;border:none;border-radius:9px;font-size:.95rem;font-weight:700;font-family:inherit;cursor:pointer;transition:all .25s}
+.pay-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--shadow)}
+.pay-steps{display:flex;gap:0;margin-bottom:2rem}
+.ps{flex:1;text-align:center;padding:.55rem;font-size:.78rem;font-weight:600;color:var(--muted);border-bottom:2.5px solid var(--border)}
+.ps.on{color:var(--p);border-bottom-color:var(--p)}
+.ps.done{color:#22c55e;border-bottom-color:#22c55e}
+.pend-box{background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.25);border-radius:9px;padding:1.1rem;text-align:center;font-size:.85rem;margin-top:1.1rem}
+.pend-box strong{display:block;font-size:.9rem;margin-bottom:.3rem;color:#d97706}
+
+/* WAIT PAGE */
+.wait-pg{padding:8rem 2rem;text-align:center;max-width:520px;margin:0 auto}
+.wait-ico{font-size:4.5rem;display:inline-block;animation:bob 2s ease-in-out infinite;margin-bottom:1.4rem}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.wait-title{font-size:1.7rem;font-weight:900;letter-spacing:-1px;margin-bottom:.9rem}
+.wait-desc{color:var(--muted);line-height:1.85;margin-bottom:1.8rem}
+.wait-card{background:var(--card);border:1.5px solid var(--border);border-radius:13px;padding:1.4rem;text-align:right;margin-bottom:1.5rem}
+.wc-r{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--border);font-size:.86rem}
+.wc-r:last-child{border-bottom:none}
+.wc-l{color:var(--muted)}
+.wc-v{font-weight:700}
+.prog-steps{display:flex;flex-direction:column;gap:.75rem;text-align:right;margin-bottom:1.8rem}
+.pst{display:flex;align-items:center;gap:.75rem;font-size:.86rem}
+.pst-d{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.75rem;flex-shrink:0;font-weight:700}
+.pst.done .pst-d{background:#22c55e;color:#fff}
+.pst.act .pst-d{background:var(--p);color:#fff;animation:pulse 1.5s infinite}
+.pst.pend .pst-d{background:var(--border);color:var(--muted)}
+.pst-t{flex:1}
+.pst-t strong{display:block;font-size:.88rem}
+.pst-t span{color:var(--muted);font-size:.78rem}
+
+/* ADMIN */
+.adm-layout{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 70px)}
+.adm-side{background:var(--surface);border-left:1.5px solid var(--border);padding:1.4rem 0}
+.adm-mi{display:flex;align-items:center;gap:.7rem;padding:.8rem 1.4rem;font-size:.85rem;font-weight:600;cursor:pointer;color:var(--muted);transition:all .2s}
+.adm-mi:hover,.adm-mi.on{background:rgba(0,0,0,.04);color:var(--p)}
+.adm-main{padding:1.8rem}
+.adm-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.8rem}
+.adm-sc{background:var(--card);border:1.5px solid var(--border);border-radius:11px;padding:1.1rem;text-align:center}
+.adm-sn{font-size:1.5rem;font-weight:900;color:var(--p)}
+.adm-sl{font-size:.75rem;color:var(--muted);margin-top:.2rem}
+.ord-tbl{background:var(--card);border:1.5px solid var(--border);border-radius:13px;overflow:hidden}
+.ot-hd{background:var(--surface);padding:.9rem 1.4rem;font-size:.78rem;font-weight:700;color:var(--muted);display:grid;grid-template-columns:1fr 1.4fr .9fr .7fr .9fr 1.1fr}
+.ot-row{padding:.9rem 1.4rem;display:grid;grid-template-columns:1fr 1.4fr .9fr .7fr .9fr 1.1fr;align-items:center;border-top:1px solid var(--border);font-size:.82rem;transition:background .2s}
+.ot-row:hover{background:rgba(0,0,0,.03)}
+.sp{padding:.22rem .65rem;border-radius:100px;font-size:.7rem;font-weight:700;display:inline-block}
+.sp-pend{background:rgba(245,158,11,.12);color:#d97706}
+.sp-ok{background:rgba(34,197,94,.12);color:#16a34a}
+.sp-no{background:rgba(239,68,68,.1);color:#dc2626}
+.ab-g{display:flex;gap:.35rem}
+.ab{padding:.28rem .65rem;border-radius:5px;font-size:.72rem;font-weight:700;font-family:inherit;cursor:pointer;border:none;transition:all .2s}
+.ab-ok{background:rgba(34,197,94,.12);color:#16a34a}
+.ab-ok:hover{background:#22c55e;color:#fff}
+.ab-no{background:rgba(239,68,68,.1);color:#dc2626}
+.ab-no:hover{background:#ef4444;color:#fff}
+.ab-v{background:var(--border);color:var(--text)}
+.ab-v:hover{background:var(--p);color:#fff}
+/* MODAL */
+.mo{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:700;display:none;align-items:center;justify-content:center;backdrop-filter:blur(4px)}
+.mo.open{display:flex}
+.mo-box{background:var(--card);border:1.5px solid var(--border);border-radius:18px;padding:2rem;max-width:500px;width:92%;position:relative;max-height:85vh;overflow-y:auto}
+.mo-cls{position:absolute;top:.9rem;left:.9rem;background:none;border:none;cursor:pointer;font-size:1.3rem;color:var(--muted);transition:color .2s}
+.mo-cls:hover{color:var(--text)}
+.mo-title{font-size:1.05rem;font-weight:800;margin-bottom:1.4rem}
+
+@media(max-width:860px){
+  nav{padding:.8rem 1.2rem}
+  .nav-links{display:none}
+  .det-grid,.pay-grid,.dash-layout,.adm-layout{grid-template-columns:1fr}
+  .adm-stats,.dash-stats{grid-template-columns:repeat(2,1fr)}
+  .pw{padding:6rem 1.2rem 3rem}
+  .sec{padding:3.5rem 1.2rem}
+  .otp-grid{gap:.4rem}
+  .otp-inp{width:42px;height:50px}
+}
+</style>
+</head>
+<body>
+<!-- BG -->
+<div class="bg-anim"><div class="bg-orb"></div><div class="bg-orb"></div><div class="bg-orb"></div></div>
+<div class="grid-lines"></div>
+<div id="cur"></div><div id="cur2"></div>
+<div class="scroll-p" id="sp"></div>
+<div class="toast" id="toast"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo" onclick="goTo('home')">RANKUP <span style="font-size:.7em;opacity:.6;font-weight:500">ACADEMY</span></div>
+  <ul class="nav-links">
+    <li><a onclick="goTo('home')">خانه</a></li>
+    <li><a onclick="showCourses()">دوره‌ها</a></li>
+    <li><a onclick="goTo('dashboard')">پنل کاربری</a></li>
+    <li><a onclick="goTo('admin')">مدیریت</a></li>
+  </ul>
+  <div class="nav-r">
+    <div class="theme-btns">
+      <div class="tb on" data-t="main" onclick="setT('main')" title="تم اصلی"></div>
+      <div class="tb" data-t="dark" onclick="setT('dark')" title="تم شب"></div>
+      <div class="tb" data-t="focus" onclick="setT('focus')" title="تم تمرکز"></div>
+      <div class="tb" data-t="exam" onclick="setT('exam')" title="تم امتحان"></div>
+      <div class="tb" data-t="energy" onclick="setT('energy')" title="تم انرژی"></div>
+    </div>
+    <button class="nb nb-o" onclick="goTo('login')">ورود</button>
+    <button class="nb nb-s" onclick="goTo('register')">ثبت‌نام</button>
+  </div>
+</nav>
+
+<!-- MODAL -->
+<div class="mo" id="mo"><div class="mo-box"><button class="mo-cls" onclick="closeMo()">✕</button><div class="mo-title" id="mo-title"></div><div id="mo-body"></div></div></div>
+
+<!-- ==================== HOME ==================== -->
+<div class="page active" id="page-home">
+  <section class="hero" id="heroSec">
+    <div class="hero-badge"><span class="badge-dot"></span>بهترین آکادمی آنلاین ایران ۱۴۰۴</div>
+    <h1>یادگیری هوشمند<br><span class="g">رتبه‌ات رو بالا ببر</span></h1>
+    <p>دوره‌های تخصصی از پایه هفتم تا کنکور — سالیانه، پیشرفته، شب امتحان و تیزهوشان با بهترین اساتید ایران</p>
+    <div class="hero-btns">
+      <button class="bp" onclick="showCourses()">مشاهده دوره‌ها</button>
+      <button class="bo">▶ نمونه رایگان</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="sn">+۸۰۰</div><div class="sl">دوره تخصصی</div></div>
+      <div class="stat"><div class="sn">+۱۲۰K</div><div class="sl">دانش‌آموز فعال</div></div>
+      <div class="stat"><div class="sn">۹۸٪</div><div class="sl">رضایت کاربران</div></div>
+      <div class="stat"><div class="sn">+۲۰۰</div><div class="sl">استاد متخصص</div></div>
+    </div>
+  </section>
+  <div class="mq"><div class="mq-track">
+    <span class="mq-item">ریاضی</span><span class="mq-item">فیزیک</span><span class="mq-item">شیمی</span><span class="mq-item">زیست</span><span class="mq-item">عربی</span><span class="mq-item">فارسی</span><span class="mq-item">زبان</span><span class="mq-item">تیزهوشان</span><span class="mq-item">کنکور</span><span class="mq-item">هندسه</span><span class="mq-item">ریاضی</span><span class="mq-item">فیزیک</span><span class="mq-item">شیمی</span><span class="mq-item">زیست</span><span class="mq-item">عربی</span><span class="mq-item">فارسی</span><span class="mq-item">زبان</span><span class="mq-item">تیزهوشان</span><span class="mq-item">کنکور</span><span class="mq-item">هندسه</span>
+  </div></div>
+  <section class="sec" id="gradesSection">
+    <div class="si">
+      <div class="stag">دوره‌های آموزشی</div>
+      <h2 class="sh">پایه‌ات رو <span>انتخاب کن</span></h2>
+      <p class="ssub" style="margin-bottom:2rem">از هفتم تا دوازدهم + تیزهوشان — هر پایه، هر درس، هر سطح</p>
+      <div class="g-grid" id="gradeGrid"></div>
+    </div>
+  </section>
+  <section class="sec" style="background:var(--surface)">
+    <div class="si">
+      <div class="stag" style="text-align:center">چرا RANKUP؟</div>
+      <h2 class="sh" style="text-align:center">تفاوت <span>ما</span></h2>
+      <p class="ssub" style="text-align:center;margin-bottom:2rem">روشی که واقعاً جواب می‌ده</p>
+      <div class="feat-grid">
+        <div class="feat-card"><div class="feat-ico">🎯</div><div class="feat-t">تدریس هدفمند</div><div class="feat-d">هر درس با تکنیک‌های تست‌زنی و هدف مشخص تدریس می‌شه</div></div>
+        <div class="feat-card"><div class="feat-ico">⚡</div><div class="feat-t">سرعت یادگیری</div><div class="feat-d">با روش‌های نوین مطالب رو ۳ برابر سریع‌تر یاد می‌گیری</div></div>
+        <div class="feat-card"><div class="feat-ico">📊</div><div class="feat-t">پیشرفت قابل اندازه</div><div class="feat-d">پیشرفت تحصیلیت رو با آمار دقیق دنبال کن</div></div>
+        <div class="feat-card"><div class="feat-ico">🏆</div><div class="feat-t">اساتید برتر</div><div class="feat-d">فقط بهترین اساتید کشور با سابقه موفقیت اثبات‌شده</div></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="fl">RANKUP ACADEMY</div>
+    <div class="fls"><a>درباره ما</a><a>تماس</a><a>حریم خصوصی</a><a>شرایط استفاده</a></div>
+    <div class="fc">© ۱۴۰۴ رنک‌آپ اکادمی — تمامی حقوق محفوظ است</div>
+  </footer>
+</div>
+
+<!-- ==================== COURSES DRILL ==================== -->
+<div class="page" id="page-courses">
+  <div class="pw">
+    <div class="bc" id="bc"></div>
+    <div id="drillContent"></div>
+  </div>
+</div>
+
+<!-- ==================== DETAIL ==================== -->
+<div class="page" id="page-detail">
+  <div class="pw">
+    <button class="back-btn" onclick="goBack()">← بازگشت</button>
+    <div class="det-grid">
+      <div>
+        <div class="det-img" id="dImg">📚</div>
+        <div id="dTag" style="font-size:.68rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--p2);margin-bottom:.4rem"></div>
+        <h1 class="det-title" id="dTitle"></h1>
+        <div class="det-meta" id="dMeta"></div>
+        <div class="det-tabs">
+          <button class="dtb on" onclick="swDT(this,'desc')">توضیحات</button>
+          <button class="dtb" onclick="swDT(this,'syl')">سرفصل‌ها</button>
+          <button class="dtb" onclick="swDT(this,'rv')">نظرات</button>
+        </div>
+        <div class="dtc on" id="dtc-desc"><p id="dDesc"></p></div>
+        <div class="dtc" id="dtc-syl"><div id="dSyl"></div></div>
+        <div class="dtc" id="dtc-rv"><div id="dRv"></div></div>
+      </div>
+      <div>
+        <div class="pbox">
+          <div class="pb-price" id="pbPrice"></div>
+          <div class="pb-old" id="pbOld"></div>
+          <div class="pb-disc" id="pbDisc" style="display:none"></div>
+          <button class="pbb pbb-b" onclick="goToPay()">خرید همین الان ←</button>
+          <button class="pbb pbb-c" onclick="showToast('🛒 دوره به سبد اضافه شد!')">+ اضافه به سبد</button>
+          <div class="pb-inc">
+            <div class="pbi">دسترسی مادام‌العمر</div>
+            <div class="pbi">فایل‌های تمرینی و جزوه</div>
+            <div class="pbi">گواهی‌نامه پس از تکمیل</div>
+            <div class="pbi">پشتیبانی مستقیم استاد</div>
+            <div class="pbi">۳۰ روز ضمانت بازگشت وجه</div>
+          </div>
+          <div class="pb-g">🛡️ پرداخت امن — کارت به کارت با تأیید مدیر</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== PAYMENT ==================== -->
+<div class="page" id="page-pay">
+  <div class="pw" style="max-width:860px">
+    <button class="back-btn" onclick="goTo('detail')">← بازگشت به دوره</button>
+    <h1 style="font-size:1.55rem;font-weight:900;letter-spacing:-1px;margin-bottom:1.4rem">تکمیل خرید</h1>
+    <div class="pay-steps">
+      <div class="ps done">۱. انتخاب دوره</div>
+      <div class="ps on">۲. پرداخت</div>
+      <div class="ps">۳. تأیید مدیر</div>
+      <div class="ps">۴. فعال‌سازی</div>
+    </div>
+    <div class="pay-grid">
+      <div>
+        <div style="font-size:.85rem;font-weight:700;margin-bottom:.9rem;color:var(--muted)">مرحله ۱ — مبلغ را به کارت زیر واریز کنید</div>
+        <div class="pay-card">
+          <div style="font-size:.8rem;color:var(--muted);margin-bottom:.4rem">شماره کارت واریز</div>
+          <div class="card-num">6037 — 9975 — 1234 — 5678</div>
+          <div class="card-hold">به نام: علی محمدی</div>
+          <div class="card-bank">بانک ملی ایران 🏦</div>
+        </div>
+        <div style="background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.25);border-radius:9px;padding:.9rem;margin-bottom:1.3rem;font-size:.83rem;color:var(--muted);line-height:1.7">
+          ⚠️ لطفاً دقیقاً مبلغ <strong id="payAmt" style="color:var(--p)"></strong> را واریز کنید و نام خود را در توضیحات واریز بنویسید.
+        </div>
+        <div style="font-size:.85rem;font-weight:700;margin-bottom:.9rem;color:var(--muted)">مرحله ۲ — اطلاعات پرداخت</div>
+        <div class="fg"><label class="fl2">نام و نام خانوادگی</label><input class="fi" id="pName" placeholder="نام کامل"/></div>
+        <div class="fg"><label class="fl2">شماره موبایل</label><input class="fi" id="pPhone" placeholder="۰۹۱۲۱۲۳۴۵۶۷"/></div>
+        <div class="fg"><label class="fl2">کد پیگیری / شماره مرجع</label><input class="fi" id="pRef" placeholder="کد پیگیری بانکی"/></div>
+        <div style="font-size:.85rem;font-weight:700;margin-bottom:.7rem;color:var(--muted)">مرحله ۳ — بارگذاری رسید</div>
+        <div class="upload-zone" id="upZone" onclick="document.getElementById('recFile').click()">
+          <input type="file" id="recFile" accept="image/*,.pdf" style="display:none" onchange="handleFile(this)"/>
+          <div class="uz-ico">📤</div>
+          <div class="uz-t">کلیک کنید یا فایل را اینجا بکشید</div>
+          <div class="uz-s">JPG، PNG یا PDF — حداکثر ۵ مگابایت</div>
+        </div>
+        <div class="rec-prev" id="recPrev">
+          <div style="font-size:1.8rem">🖼️</div>
+          <div><div class="rp-nm" id="rpNm"></div><div class="rp-sz" id="rpSz"></div></div>
+          <button class="rp-del" onclick="removeFile()">✕</button>
+        </div>
+        <button class="pay-btn" onclick="submitPay()">ارسال برای تأیید مدیر ←</button>
+        <div style="text-align:center;margin-top:.7rem;font-size:.75rem;color:var(--muted)">🔒 اطلاعات شما کاملاً محرمانه است</div>
+      </div>
+      <div>
+        <div class="ord-side">
+          <div class="os-t">خلاصه سفارش</div>
+          <div class="os-i">
+            <div id="payIco" style="font-size:1.4rem"></div>
+            <div class="os-in" id="payNm"></div>
+            <div class="os-ip" id="payPr"></div>
+          </div>
+          <hr style="border:none;border-top:1px solid var(--border);margin:.7rem 0"/>
+          <div class="os-tot"><span>قابل پرداخت</span><span class="os-tp" id="payTot"></span></div>
+          <div class="coupon-row">
+            <input class="coup-i" id="cupI" placeholder="کد تخفیف"/>
+            <button class="coup-b" onclick="applyCoupon()">اعمال</button>
+          </div>
+          <div class="pend-box"><strong>⏳ در انتظار تأیید مدیر</strong>پس از بارگذاری رسید، ظرف ۲–۴ ساعت بررسی و دوره فعال می‌شود.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WAITING -->
+<div class="page" id="page-wait">
+  <div class="wait-pg">
+    <div class="wait-ico">⏳</div>
+    <h1 class="wait-title">رسید شما دریافت شد!</h1>
+    <p class="wait-desc">اطلاعات پرداخت ثبت شد و مدیر در حال بررسی است. نتیجه از طریق پیامک اطلاع‌رسانی می‌شود.</p>
+    <div class="wait-card">
+      <div class="wc-r"><span class="wc-l">شماره پیگیری</span><span class="wc-v" id="wOId"></span></div>
+      <div class="wc-r"><span class="wc-l">دوره</span><span class="wc-v" id="wCN"></span></div>
+      <div class="wc-r"><span class="wc-l">مبلغ</span><span class="wc-v" id="wAmt"></span></div>
+      <div class="wc-r"><span class="wc-l">وضعیت</span><span class="wc-v" style="color:#d97706">در انتظار تأیید ⏳</span></div>
+    </div>
+    <div class="prog-steps">
+      <div class="pst done"><div class="pst-d">✓</div><div class="pst-t"><strong>ثبت سفارش</strong><span>انجام شد</span></div></div>
+      <div class="pst done"><div class="pst-d">✓</div><div class="pst-t"><strong>بارگذاری رسید</strong><span>انجام شد</span></div></div>
+      <div class="pst act"><div class="pst-d">⏳</div><div class="pst-t"><strong>بررسی مدیر</strong><span>۲ تا ۴ ساعت</span></div></div>
+      <div class="pst pend"><div class="pst-d">4</div><div class="pst-t"><strong>فعال‌سازی دوره</strong><span>در انتظار</span></div></div>
+    </div>
+    <button class="bp" onclick="goTo('dashboard')">مشاهده پنل کاربری ←</button>
+  </div>
+</div>
+
+<!-- ==================== LOGIN ==================== -->
+<div class="page" id="page-login">
+  <div class="auth-wrap">
+    <div class="auth-box">
+      <div class="auth-title">ورود به حساب</div>
+      <div class="auth-sub">خوش برگشتی! وارد حساب کاربریت شو</div>
+      <div class="auth-steps">
+        <div class="as on" id="ls1">۱. شناسایی</div>
+        <div class="as" id="ls2">۲. احراز هویت</div>
+        <div class="as" id="ls3">۳. تأیید بیومتریک</div>
+      </div>
+      <!-- Step 1 -->
+      <div class="auth-step on" id="lstep1">
+        <div class="fg"><label class="fl2">شماره موبایل یا ایمیل</label><input class="fi" id="lPhone" placeholder="۰۹۱۲۱۲۳۴۵۶۷"/></div>
+        <div class="captcha-wrap">
+          <div style="font-size:.75rem;color:var(--muted);margin-bottom:.6rem">🤖 تأیید کنید که ربات نیستید</div>
+          <div class="captcha-q" id="capQ"></div>
+          <div class="captcha-opts" id="capOpts"></div>
+        </div>
+        <button class="fb" onclick="loginStep1()">ارسال کد تأیید ←</button>
+        <div class="auth-or">یا</div>
+        <div class="social-btns">
+          <button class="soc-btn" onclick="showToast('🔗 ورود با گوگل')">🌐 گوگل</button>
+          <button class="soc-btn" onclick="showToast('📱 ورود با Apple')">🍎 Apple</button>
+        </div>
+        <div style="text-align:center;margin-top:1.2rem;font-size:.82rem;color:var(--muted)">حساب نداری؟ <span style="color:var(--p);cursor:pointer;font-weight:700" onclick="goTo('register')">ثبت‌نام کن</span></div>
+      </div>
+      <!-- Step 2: OTP -->
+      <div class="auth-step" id="lstep2">
+        <div style="text-align:center;margin-bottom:1.2rem;font-size:.88rem;color:var(--muted)">کد ۶ رقمی ارسال‌شده به <strong id="lPhoneShow" style="color:var(--p)"></strong> را وارد کنید</div>
+        <div class="otp-grid" id="lotpGrid"></div>
+        <div class="otp-timer">ارسال مجدد تا <span id="lTimer">02:00</span></div>
+        <button class="fb" onclick="loginStep2()">تأیید کد</button>
+      </div>
+      <!-- Step 3: Biometric -->
+      <div class="auth-step" id="lstep3">
+        <div class="bio-wrap">
+          <div class="bio-ring" id="bioRing"><span>🔐</span></div>
+          <div style="font-size:.92rem;font-weight:700;margin-bottom:.5rem">تأیید هویت پیشرفته</div>
+          <div style="font-size:.82rem;color:var(--muted);margin-bottom:1.2rem">یکی از روش‌های زیر را انتخاب کنید</div>
+          <div class="bio-methods">
+            <div class="bio-m" onclick="bioDone()"><span class="bmi">👆</span>اثر انگشت</div>
+            <div class="bio-m" onclick="bioDone()"><span class="bmi">🤳</span>تشخیص چهره</div>
+            <div class="bio-m" onclick="bioPIN()"><span class="bmi">🔢</span>کد PIN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== REGISTER ==================== -->
+<div class="page" id="page-register">
+  <div class="auth-wrap">
+    <div class="auth-box">
+      <div class="auth-title">ثبت‌نام در RANKUP</div>
+      <div class="auth-sub">حساب جدید بساز و یادگیری رو شروع کن</div>
+      <div class="auth-steps">
+        <div class="as on" id="rs1">۱. اطلاعات</div>
+        <div class="as" id="rs2">۲. تأیید موبایل</div>
+        <div class="as" id="rs3">۳. احراز هویت</div>
+        <div class="as" id="rs4">۴. تکمیل</div>
+      </div>
+      <!-- Step 1 -->
+      <div class="auth-step on" id="rstep1">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem">
+          <div class="fg"><label class="fl2">نام</label><input class="fi" id="rFn" placeholder="علی"/></div>
+          <div class="fg"><label class="fl2">نام خانوادگی</label><input class="fi" id="rLn" placeholder="رضایی"/></div>
+        </div>
+        <div class="fg"><label class="fl2">شماره موبایل</label><input class="fi" id="rPhone" placeholder="۰۹۱۲۱۲۳۴۵۶۷"/></div>
+        <div class="fg"><label class="fl2">ایمیل (اختیاری)</label><input class="fi" id="rEmail" placeholder="ali@example.com" type="email"/></div>
+        <div class="fg">
+          <label class="fl2">رمز عبور</label>
+          <input class="fi" id="rPass" placeholder="حداقل ۸ کاراکتر" type="password" oninput="checkPass(this)"/>
+          <div class="strength-bar"><div class="strength-fill" id="sFill" style="width:0%"></div></div>
+          <div class="strength-txt" id="sTxt"></div>
+        </div>
+        <div class="fg"><label class="fl2">تکرار رمز</label><input class="fi" id="rPass2" placeholder="رمز را تکرار کنید" type="password"/></div>
+        <button class="fb" onclick="regStep1()">ادامه ←</button>
+        <div style="text-align:center;margin-top:1rem;font-size:.82rem;color:var(--muted)">حساب داری؟ <span style="color:var(--p);cursor:pointer;font-weight:700" onclick="goTo('login')">وارد شو</span></div>
+      </div>
+      <!-- Step 2: OTP -->
+      <div class="auth-step" id="rstep2">
+        <div style="text-align:center;margin-bottom:1.2rem;font-size:.88rem;color:var(--muted)">کد تأیید به موبایلت ارسال شد</div>
+        <div class="otp-grid" id="rotpGrid"></div>
+        <div class="otp-timer">ارسال مجدد تا <span id="rTimer">02:00</span></div>
+        <button class="fb" onclick="regStep2()">تأیید کد</button>
+      </div>
+      <!-- Step 3: ID Verify -->
+      <div class="auth-step" id="rstep3">
+        <div style="text-align:center;margin-bottom:1.5rem">
+          <div style="font-size:2.5rem;margin-bottom:.8rem">🪪</div>
+          <div style="font-weight:700;margin-bottom:.4rem">احراز هویت پیشرفته</div>
+          <div style="font-size:.82rem;color:var(--muted)">برای امنیت حساب، هویتت رو تأیید کن</div>
+        </div>
+        <div class="fg"><label class="fl2">کد ملی</label><input class="fi" id="rNid" placeholder="۰۰۱۲۳۴۵۶۷۸"/></div>
+        <div class="fg"><label class="fl2">تاریخ تولد</label><input class="fi" id="rBd" placeholder="۱۳۸۵/۰۱/۱۵"/></div>
+        <div style="background:var(--surface);border:1.5px dashed var(--border);border-radius:10px;padding:1.5rem;text-align:center;cursor:pointer;margin-bottom:1rem" onclick="showToast('📷 دوربین فعال شد...')">
+          <div style="font-size:2rem;margin-bottom:.5rem">📸</div>
+          <div style="font-size:.83rem;color:var(--muted)">تصویر سلفی با کارت ملی<br><span style="font-size:.75rem">کلیک کنید تا دوربین فعال شود</span></div>
+        </div>
+        <button class="fb" onclick="regStep3()">تأیید هویت ←</button>
+      </div>
+      <!-- Step 4: Done -->
+      <div class="auth-step" id="rstep4">
+        <div style="text-align:center;padding:1.5rem 0">
+          <div style="font-size:4rem;margin-bottom:1rem;animation:fu .5s ease">🎉</div>
+          <div style="font-size:1.1rem;font-weight:900;margin-bottom:.5rem">ثبت‌نام با موفقیت انجام شد!</div>
+          <div style="font-size:.85rem;color:var(--muted);margin-bottom:1.5rem">حساب کاربریت آماده‌ست. بریم یاد بگیریم!</div>
+          <button class="bp" onclick="goTo('dashboard')">ورود به پنل کاربری ←</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== DASHBOARD ==================== -->
+<div class="page" id="page-dashboard">
+  <div class="pw">
+    <div class="dash-layout">
+      <div class="dash-side">
+        <div class="dp-card">
+          <div class="dp-av">👤</div>
+          <div class="dp-name">علی رضایی</div>
+          <div class="dp-email">ali@rankup.ir</div>
+          <div class="dp-badge">⭐ دانش‌آموز فعال</div>
+        </div>
+        <div class="dash-menu">
+          <div class="dm-i on" onclick="swDash(this,'courses')"><span>📚</span> دوره‌های من</div>
+          <div class="dm-i" onclick="swDash(this,'certs')"><span>🏆</span> گواهی‌نامه‌ها</div>
+          <div class="dm-i" onclick="swDash(this,'activity')"><span>📊</span> فعالیت‌های اخیر</div>
+          <div class="dm-i" onclick="swDash(this,'settings')"><span>⚙️</span> تنظیمات</div>
+          <div class="dm-i" onclick="goTo('home')"><span>🏠</span> بازگشت به سایت</div>
+        </div>
+      </div>
+      <div class="dash-c" id="dashC">
+        <div class="dash-stats">
+          <div class="dsc"><div class="dsc-n">۳</div><div class="dsc-l">دوره فعال</div></div>
+          <div class="dsc"><div class="dsc-n">۶۵٪</div><div class="dsc-l">میانگین پیشرفت</div></div>
+          <div class="dsc"><div class="dsc-n">۱</div><div class="dsc-l">گواهی‌نامه</div></div>
+        </div>
+        <div id="dashTab-courses">
+          <div class="ds-title">دوره‌های من</div>
+          <div class="ec-grid">
+            <div class="ec"><div class="ec-th" style="background:linear-gradient(135deg,#1a2d4a,#0a1628)">📐</div><div class="ec-b"><div class="ec-nm">سالیانه ریاضی دهم ریاضی</div><div class="pb2"><div class="pf" style="width:72%"></div></div><div class="pt"><span>۷۲٪</span><span>۳۶/۵۰ ساعت</span></div><button class="cont-b">ادامه یادگیری ←</button></div></div>
+            <div class="ec"><div class="ec-th" style="background:linear-gradient(135deg,#1a0a2e,#2a0a4a)">⚗️</div><div class="ec-b"><div class="ec-nm">سالیانه شیمی یازدهم تجربی</div><div class="pb2"><div class="pf" style="width:45%"></div></div><div class="pt"><span>۴۵٪</span><span>۲۷/۶۰ ساعت</span></div><button class="cont-b">ادامه یادگیری ←</button></div></div>
+            <div class="ec"><div class="ec-th" style="background:linear-gradient(135deg,#0a2820,#0a4a2a)">🧬</div><div class="ec-b"><div class="ec-nm">سالیانه زیست دوازدهم</div><div class="pb2"><div class="pf" style="width:100%"></div></div><div class="pt"><span>✅ تکمیل</span><span>۵۵/۵۵ ساعت</span></div><button class="cont-b" style="color:#16a34a;border-color:rgba(34,197,94,.3)">مشاهده گواهی‌نامه 🏆</button></div></div>
+          </div>
+        </div>
+        <div id="dashTab-certs" style="display:none">
+          <div class="ds-title">گواهی‌نامه‌ها</div>
+          <div class="cert-grid">
+            <div class="cert-c"><div class="cert-ico">🏆</div><div class="cert-n">سالیانه زیست دوازدهم</div><div class="cert-d">صادر شده: ۱ خرداد ۱۴۰۴</div><button class="cert-dl">⬇ دانلود PDF</button></div>
+          </div>
+        </div>
+        <div id="dashTab-activity" style="display:none">
+          <div class="ds-title">فعالیت‌های اخیر</div>
+          <div class="act-list">
+            <div class="act-i"><div class="act-ic">▶️</div><div class="act-t">فصل <strong>۸: انتگرال</strong> از دوره ریاضی دهم</div><div class="act-tm">۱ ساعت پیش</div></div>
+            <div class="act-i"><div class="act-ic">✅</div><div class="act-t">آزمون <strong>فصل ۷ شیمی</strong> با نمره ۹۲٪</div><div class="act-tm">دیروز</div></div>
+            <div class="act-i"><div class="act-ic">🏆</div><div class="act-t">گواهی‌نامه <strong>زیست دوازدهم</strong> دریافت شد</div><div class="act-tm">۳ روز پیش</div></div>
+            <div class="act-i"><div class="act-ic">🛒</div><div class="act-t">خرید دوره <strong>شیمی یازدهم</strong> تأیید شد</div><div class="act-tm">۱ هفته پیش</div></div>
+          </div>
+        </div>
+        <div id="dashTab-settings" style="display:none">
+          <div class="sett-box">
+            <div class="sett-t">اطلاعات شخصی</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:.8rem">
+              <div class="fg"><label class="fl2">نام</label><input class="fi" value="علی"/></div>
+              <div class="fg"><label class="fl2">نام خانوادگی</label><input class="fi" value="رضایی"/></div>
+            </div>
+            <div class="fg" style="margin-bottom:.8rem"><label class="fl2">ایمیل (اختیاری)</label><input class="fi" value="ali@rankup.ir"/></div>
+            <button class="bp" style="padding:.7rem 1.5rem;font-size:.85rem;width:auto">ذخیره تغییرات</button>
+          </div>
+          <div class="sett-box">
+            <div class="sett-t">اعلان‌ها</div>
+            <div class="nr"><span>یادآور مطالعه روزانه</span><div class="tog on" onclick="this.classList.toggle('on')"></div></div>
+            <div class="nr"><span>اطلاعیه‌های تخفیف</span><div class="tog on" onclick="this.classList.toggle('on')"></div></div>
+            <div class="nr"><span>پیام‌های تیم رنک‌آپ</span><div class="tog" onclick="this.classList.toggle('on')"></div></div>
+            <div class="nr"><span>اطلاع‌رسانی عمومی</span><div class="tog on" onclick="this.classList.toggle('on')"></div></div>
+            <div class="nr"><span>اضافه شدن دوره جدید</span><div class="tog" onclick="this.classList.toggle('on')"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== ADMIN ==================== -->
+<div class="page" id="page-admin">
+  <div style="padding-top:70px">
+    <div class="adm-layout">
+      <div class="adm-side">
+        <div style="padding:.9rem 1.4rem 1.2rem;font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">پنل مدیریت</div>
+        <div class="adm-mi on" onclick="swAdm(this,'orders')"><span>📋</span> سفارش‌ها</div>
+        <div class="adm-mi" onclick="swAdm(this,'approved')"><span>✅</span> تأیید شده</div>
+        <div class="adm-mi" onclick="swAdm(this,'rejected')"><span>❌</span> رد شده</div>
+        <div class="adm-mi" onclick="goTo('home')"><span>🏠</span> بازگشت</div>
+      </div>
+      <div class="adm-main">
+        <div class="adm-stats">
+          <div class="adm-sc"><div class="adm-sn">۱۲</div><div class="adm-sl">در انتظار تأیید</div></div>
+          <div class="adm-sc"><div class="adm-sn">۸۴</div><div class="adm-sl">تأیید شده (ماه)</div></div>
+          <div class="adm-sc"><div class="adm-sn">۳</div><div class="adm-sl">رد شده</div></div>
+          <div class="adm-sc"><div class="adm-sn" style="font-size:1.1rem">۱۲.۴M</div><div class="adm-sl">درآمد (تومان)</div></div>
+        </div>
+        <div id="admTab-orders"><div class="ds-title" style="margin-bottom:1rem">سفارش‌های در انتظار</div><div class="ord-tbl"><div class="ot-hd"><span>شناسه</span><span>دانش‌آموز</span><span>دوره</span><span>مبلغ</span><span>وضعیت</span><span>عملیات</span></div><div id="ordBody"></div></div></div>
+        <div id="admTab-approved" style="display:none"><div class="ds-title" style="margin-bottom:1rem">تأیید شده‌ها</div><div class="ord-tbl"><div class="ot-hd"><span>شناسه</span><span>دانش‌آموز</span><span>دوره</span><span>مبلغ</span><span>وضعیت</span><span>تاریخ</span></div><div id="appBody"></div></div></div>
+        <div id="admTab-rejected" style="display:none"><div class="ds-title" style="margin-bottom:1rem">رد شده‌ها</div><div class="ord-tbl"><div class="ot-hd"><span>شناسه</span><span>دانش‌آموز</span><span>دوره</span><span>مبلغ</span><span>وضعیت</span><span>دلیل</span></div><div id="rejBody"></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+// ===== DATA =====
+const grades=[
+  {id:'g7',name:'پایه هفتم',icon:'7️⃣',sub:'متوسطه اول',color:'#3b6bff'},
+  {id:'g8',name:'پایه هشتم',icon:'8️⃣',sub:'متوسطه اول',color:'#a855f7'},
+  {id:'g9',name:'پایه نهم',icon:'9️⃣',sub:'متوسطه اول — نهایی',badge:'نهایی',color:'#f59e0b'},
+  {id:'g10',name:'پایه دهم',icon:'🔟',sub:'متوسطه دوم',color:'#22c55e'},
+  {id:'g11',name:'پایه یازدهم',icon:'📗',sub:'متوسطه دوم',color:'#06b6d4'},
+  {id:'g12',name:'پایه دوازدهم',icon:'📕',sub:'کنکور',badge:'کنکور',color:'#ef4444'},
+  {id:'tiz',name:'تیزهوشان',icon:'💎',sub:'سمپاد',badge:'ویژه',color:'#f97316'},
+];
+
+const cdb={
+g7:{types:[
+  {id:'s',n:'سالیانه',ico:'📚',cs:[
+    {n:'سالیانه ریاضی هفتم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۳۵۰,۰۰۰',op:'۶۰۰,۰۰۰',h:'۴۰',st:'۳,۲۰۰'},
+    {n:'سالیانه علوم هفتم',tag:'علوم',e:'🔬',bg:'#0a2820',p:'۳۵۰,۰۰۰',h:'۳۸',st:'۲,۸۰۰'},
+    {n:'سالیانه زبان انگلیسی هفتم',tag:'زبان',e:'🇬🇧',bg:'#1a0a2e',p:'۲۸۰,۰۰۰',h:'۳۰',st:'۴,۱۰۰'},
+    {n:'سالیانه عربی هفتم',tag:'عربی',e:'📖',bg:'#2a1a0a',p:'۲۸۰,۰۰۰',h:'۲۸',st:'۲,۴۰۰'},
+    {n:'سالیانه ادبیات فارسی هفتم',tag:'فارسی',e:'📝',bg:'#0a2820',p:'۲۸۰,۰۰۰',h:'۳۲',st:'۳,۶۰۰'},
+    {n:'سالیانه پیام‌های آسمان هفتم',tag:'دینی',e:'🌙',bg:'#1a2a0a',p:'۲۲۰,۰۰۰',h:'۲۰',st:'۱,۸۰۰'},
+    {n:'سالیانه مطالعات اجتماعی هفتم',tag:'اجتماعی',e:'🌍',bg:'#0a1a2a',p:'۲۲۰,۰۰۰',h:'۲۴',st:'۲,۱۰۰'},
+  ]},
+  {id:'sh',n:'شب امتحان',ico:'🌙',cs:[
+    {n:'شب‌امتحان ریاضی هفتم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۱۵۰,۰۰۰',h:'۱۰',st:'۵,۴۰۰'},
+    {n:'شب‌امتحان علوم هفتم',tag:'علوم',e:'🔬',bg:'#0a2820',p:'۱۵۰,۰۰۰',h:'۸',st:'۴,۸۰۰'},
+    {n:'شب‌امتحان زبان هفتم',tag:'زبان',e:'🇬🇧',bg:'#1a0a2e',p:'۱۲۰,۰۰۰',h:'۷',st:'۶,۲۰۰'},
+    {n:'شب‌امتحان عربی هفتم',tag:'عربی',e:'📖',bg:'#2a1a0a',p:'۱۲۰,۰۰۰',h:'۶',st:'۳,۸۰۰'},
+    {n:'شب‌امتحان فارسی هفتم',tag:'فارسی',e:'📝',bg:'#0a2820',p:'۱۲۰,۰۰۰',h:'۷',st:'۴,۶۰۰'},
+    {n:'شب‌امتحان دینی هفتم',tag:'دینی',e:'🌙',bg:'#1a2a0a',p:'۹۰,۰۰۰',h:'۵',st:'۲,۲۰۰'},
+    {n:'شب‌امتحان مطالعات هفتم',tag:'اجتماعی',e:'🌍',bg:'#0a1a2a',p:'۹۰,۰۰۰',h:'۵',st:'۲,۸۰۰'},
+  ]},
+]},
+g8:{types:[
+  {id:'s',n:'سالیانه',ico:'📚',cs:[
+    {n:'سالیانه ریاضی هشتم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۳۵۰,۰۰۰',op:'۶۰۰,۰۰۰',h:'۴۲',st:'۳,۱۰۰'},
+    {n:'سالیانه علوم هشتم',tag:'علوم',e:'🔬',bg:'#0a2820',p:'۳۵۰,۰۰۰',h:'۴۰',st:'۲,۷۰۰'},
+    {n:'سالیانه زبان انگلیسی هشتم',tag:'زبان',e:'🇬🇧',bg:'#1a0a2e',p:'۲۸۰,۰۰۰',h:'۳۲',st:'۳,۸۰۰'},
+    {n:'سالیانه عربی هشتم',tag:'عربی',e:'📖',bg:'#2a1a0a',p:'۲۸۰,۰۰۰',h:'۳۰',st:'۲,۳۰۰'},
+    {n:'سالیانه فارسی هشتم',tag:'فارسی',e:'📝',bg:'#0a2820',p:'۲۸۰,۰۰۰',h:'۳۲',st:'۳,۴۰۰'},
+    {n:'سالیانه دینی هشتم',tag:'دینی',e:'🌙',bg:'#1a2a0a',p:'۲۲۰,۰۰۰',h:'۲۲',st:'۱,۶۰۰'},
+    {n:'سالیانه مطالعات هشتم',tag:'اجتماعی',e:'🌍',bg:'#0a1a2a',p:'۲۲۰,۰۰۰',h:'۲۴',st:'۱,۹۰۰'},
+  ]},
+  {id:'sh',n:'شب امتحان',ico:'🌙',cs:[
+    {n:'شب‌امتحان ریاضی هشتم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۱۵۰,۰۰۰',h:'۱۰',st:'۵,۱۰۰'},
+    {n:'شب‌امتحان علوم هشتم',tag:'علوم',e:'🔬',bg:'#0a2820',p:'۱۵۰,۰۰۰',h:'۹',st:'۴,۵۰۰'},
+    {n:'شب‌امتحان زبان هشتم',tag:'زبان',e:'🇬🇧',bg:'#1a0a2e',p:'۱۲۰,۰۰۰',h:'۷',st:'۵,۸۰۰'},
+    {n:'شب‌امتحان عربی هشتم',tag:'عربی',e:'📖',bg:'#2a1a0a',p:'۱۲۰,۰۰۰',h:'۷',st:'۳,۲۰۰'},
+    {n:'شب‌امتحان فارسی هشتم',tag:'فارسی',e:'📝',bg:'#0a2820',p:'۱۲۰,۰۰۰',h:'۷',st:'۴,۱۰۰'},
+  ]},
+]},
+g9:{types:[
+  {id:'s',n:'سالیانه',ico:'📚',cs:[
+    {n:'سالیانه ریاضی نهم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۳۸۰,۰۰۰',op:'۶۵۰,۰۰۰',h:'۴۵',st:'۴,۲۰۰'},
+    {n:'سالیانه علوم نهم',tag:'علوم',e:'🔬',bg:'#0a2820',p:'۳۸۰,۰۰۰',h:'۴۲',st:'۳,۸۰۰'},
+    {n:'سالیانه زبان نهم',tag:'زبان',e:'🇬🇧',bg:'#1a0a2e',p:'۳۰۰,۰۰۰',h:'۳۵',st:'۴,۶۰۰'},
+    {n:'سالیانه عربی نهم',tag:'عربی',e:'📖',bg:'#2a1a0a',p:'۳۰۰,۰۰۰',h:'۳۲',st:'۳,۱۰۰'},
+    {n:'سالیانه فارسی نهم',tag:'فارسی',e:'📝',bg:'#0a2820',p:'۳۰۰,۰۰۰',h:'۳۵',st:'۴,۰۰۰'},
+    {n:'سالیانه دینی نهم',tag:'دینی',e:'🌙',bg:'#1a2a0a',p:'۲۴۰,۰۰۰',h:'۲۵',st:'۲,۰۰۰'},
+    {n:'سالیانه مطالعات نهم',tag:'اجتماعی',e:'🌍',bg:'#0a1a2a',p:'۲۴۰,۰۰۰',h:'۲۸',st:'۲,۴۰۰'},
+  ]},
+  {id:'sh',n:'شب امتحان',ico:'🌙',cs:[
+    {n:'شب‌امتحان ریاضی نهم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۱۸۰,۰۰۰',h:'۱۲',st:'۶,۸۰۰'},
+    {n:'شب‌امتحان علوم نهم',tag:'علوم',e:'🔬',bg:'#0a2820',p:'۱۸۰,۰۰۰',h:'۱۰',st:'۶,۲۰۰'},
+    {n:'شب‌امتحان زبان نهم',tag:'زبان',e:'🇬🇧',bg:'#1a0a2e',p:'۱۵۰,۰۰۰',h:'۸',st:'۷,۴۰۰'},
+    {n:'شب‌امتحان عربی نهم',tag:'عربی',e:'📖',bg:'#2a1a0a',p:'۱۵۰,۰۰۰',h:'۸',st:'۵,۱۰۰'},
+    {n:'شب‌امتحان فارسی نهم',tag:'فارسی',e:'📝',bg:'#0a2820',p:'۱۵۰,۰۰۰',h:'۸',st:'۵,۸۰۰'},
+  ]},
+]},
+g10:{types:[
+  {id:'s',n:'سالیانه',ico:'📚',cs:[
+    {n:'سالیانه ریاضی دهم (ریاضی)',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۵۵۰,۰۰۰',op:'۹۰۰,۰۰۰',h:'۵۰',st:'۵,۸۰۰'},
+    {n:'سالیانه هندسه دهم (ریاضی)',tag:'هندسه',e:'📏',bg:'#0a1a2a',p:'۴۸۰,۰۰۰',h:'۴۵',st:'۴,۲۰۰'},
+    {n:'سالیانه فیزیک دهم (ریاضی)',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۵۵۰,۰۰۰',op:'۸۸۰,۰۰۰',h:'۵۲',st:'۵,۱۰۰'},
+    {n:'سالیانه شیمی دهم (ریاضی)',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۵۰۰,۰۰۰',h:'۴۸',st:'۴,۶۰۰'},
+    {n:'سالیانه ریاضی تجربی دهم',tag:'ریاضی تجربی',e:'🧮',bg:'#0a1628',p:'۵۵۰,۰۰۰',h:'۵۰',st:'۶,۲۰۰'},
+    {n:'سالیانه زیست دهم (تجربی)',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۵۵۰,۰۰۰',op:'۸۵۰,۰۰۰',h:'۵۵',st:'۷,۱۰۰'},
+    {n:'سالیانه فیزیک تجربی دهم',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۵۰۰,۰۰۰',h:'۴۸',st:'۵,۴۰۰'},
+    {n:'سالیانه شیمی تجربی دهم',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۵۰۰,۰۰۰',h:'۴۵',st:'۴,۸۰۰'},
+    {n:'سالیانه ریاضی و آمار دهم (انسانی)',tag:'انسانی',e:'📊',bg:'#0a1a2a',p:'۴۵۰,۰۰۰',h:'۴۲',st:'۳,۵۰۰'},
+    {n:'سالیانه دروس انسانی دهم',tag:'انسانی',e:'📚',bg:'#2a1a0a',p:'۴۵۰,۰۰۰',h:'۴۰',st:'۳,۲۰۰'},
+  ]},
+  {id:'p',n:'پیشرفته',ico:'🚀',cs:[
+    {n:'مهارت حل‌مسئله ریاضی دهم (TIQ)',tag:'ریاضی',e:'🎯',bg:'#1a0a2e',p:'۷۰۰,۰۰۰',op:'۱,۱۰۰,۰۰۰',h:'۶۵',st:'۱,۶۰۰'},
+    {n:'تست‌های ترکیبی و دام‌دار ریاضی دهم',tag:'ریاضی',e:'🔥',bg:'#2a0a0a',p:'۶۵۰,۰۰۰',h:'۵۸',st:'۱,۴۰۰'},
+    {n:'ریاضی پیشرفته دهم',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۶۵۰,۰۰۰',op:'۱,۰۰۰,۰۰۰',h:'۶۰',st:'۲,۱۰۰'},
+    {n:'هندسه پیشرفته دهم',tag:'هندسه',e:'📏',bg:'#0a1a2a',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۱,۸۰۰'},
+    {n:'استوکیومتری پیشرفته شیمی دهم',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۶۰۰,۰۰۰',h:'۵۰',st:'۱,۲۰۰'},
+    {n:'زیست عمقی دهم',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۶۵۰,۰۰۰',op:'۱,۰۵۰,۰۰۰',h:'۶۵',st:'۲,۳۰۰'},
+  ]},
+  {id:'sh',n:'شب امتحان',ico:'🌙',cs:[
+    {n:'شب‌امتحان ریاضی دهم (ریاضی)',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۲۲۰,۰۰۰',h:'۱۲',st:'۸,۴۰۰'},
+    {n:'شب‌امتحان هندسه دهم',tag:'هندسه',e:'📏',bg:'#0a1a2a',p:'۲۰۰,۰۰۰',h:'۱۰',st:'۶,۸۰۰'},
+    {n:'شب‌امتحان فیزیک دهم',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۲۲۰,۰۰۰',h:'۱۲',st:'۷,۶۰۰'},
+    {n:'شب‌امتحان شیمی دهم',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۲۰۰,۰۰۰',h:'۱۱',st:'۶,۹۰۰'},
+    {n:'شب‌امتحان زیست دهم',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۲۲۰,۰۰۰',h:'۱۲',st:'۷,۲۰۰'},
+  ]},
+]},
+g11:{types:[
+  {id:'s',n:'سالیانه',ico:'📚',cs:[
+    {n:'سالیانه حسابان یازدهم (ریاضی)',tag:'حسابان',e:'📐',bg:'#0a1628',p:'۶۵۰,۰۰۰',op:'۱,۰۵۰,۰۰۰',h:'۶۰',st:'۶,۲۰۰'},
+    {n:'سالیانه هندسه یازدهم (ریاضی)',tag:'هندسه',e:'📏',bg:'#0a1a2a',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۵,۱۰۰'},
+    {n:'سالیانه فیزیک یازدهم (ریاضی)',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۶۵۰,۰۰۰',op:'۱,۰۰۰,۰۰۰',h:'۶۰',st:'۵,۶۰۰'},
+    {n:'سالیانه شیمی یازدهم (ریاضی)',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۵,۰۰۰'},
+    {n:'سالیانه ریاضی تجربی یازدهم',tag:'ریاضی تجربی',e:'🧮',bg:'#0a1628',p:'۶۵۰,۰۰۰',h:'۵۸',st:'۶,۸۰۰'},
+    {n:'سالیانه زیست یازدهم (تجربی)',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۶۵۰,۰۰۰',op:'۱,۰۵۰,۰۰۰',h:'۶۵',st:'۸,۴۰۰'},
+    {n:'سالیانه فیزیک یازدهم (تجربی)',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۵,۹۰۰'},
+    {n:'سالیانه شیمی یازدهم (تجربی)',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۵,۲۰۰'},
+    {n:'سالیانه ریاضی و آمار یازدهم (انسانی)',tag:'انسانی',e:'📊',bg:'#0a1a2a',p:'۵۵۰,۰۰۰',h:'۵۰',st:'۳,۸۰۰'},
+    {n:'سالیانه فلسفه و منطق یازدهم',tag:'فلسفه',e:'🧠',bg:'#2a0a2a',p:'۵۰۰,۰۰۰',h:'۴۵',st:'۳,۴۰۰'},
+    {n:'سالیانه جامعه‌شناسی/اقتصاد یازدهم',tag:'انسانی',e:'📈',bg:'#0a2a2a',p:'۵۰۰,۰۰۰',h:'۴۵',st:'۳,۱۰۰'},
+  ]},
+  {id:'p',n:'پیشرفته',ico:'🚀',cs:[
+    {n:'تست‌های کنکوری VIP حسابان یازدهم',tag:'حسابان',e:'🏆',bg:'#0a1628',p:'۸۰۰,۰۰۰',op:'۱,۲۵۰,۰۰۰',h:'۷۰',st:'۲,۸۰۰'},
+    {n:'مهارت حل مسائل چندمرحله‌ای حسابان',tag:'حسابان',e:'📐',bg:'#1a0a2e',p:'۷۵۰,۰۰۰',h:'۶۵',st:'۲,۱۰۰'},
+    {n:'مسائل پیچیده فیزیک یازدهم',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۸۰۰,۰۰۰',op:'۱,۲۰۰,۰۰۰',h:'۷۰',st:'۲,۴۰۰'},
+    {n:'اسید و باز / الکتروشیمی شیمی یازدهم',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۷۵۰,۰۰۰',h:'۶۰',st:'۲,۲۰۰'},
+    {n:'زیست ترکیبی یازدهم',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۸۰۰,۰۰۰',op:'۱,۲۵۰,۰۰۰',h:'۷۵',st:'۳,۲۰۰'},
+  ]},
+  {id:'sh',n:'شب امتحان',ico:'🌙',cs:[
+    {n:'شب‌امتحان حسابان یازدهم',tag:'حسابان',e:'📐',bg:'#0a1628',p:'۲۵۰,۰۰۰',h:'۱۴',st:'۹,۸۰۰'},
+    {n:'شب‌امتحان هندسه یازدهم',tag:'هندسه',e:'📏',bg:'#0a1a2a',p:'۲۲۰,۰۰۰',h:'۱۲',st:'۷,۸۰۰'},
+    {n:'شب‌امتحان فیزیک یازدهم',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۲۵۰,۰۰۰',h:'۱۴',st:'۸,۹۰۰'},
+    {n:'شب‌امتحان شیمی یازدهم',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۲۲۰,۰۰۰',h:'۱۲',st:'۸,۱۰۰'},
+    {n:'شب‌امتحان زیست یازدهم',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۲۵۰,۰۰۰',h:'۱۴',st:'۹,۲۰۰'},
+  ]},
+]},
+g12:{types:[
+  {id:'s',n:'سالیانه',ico:'📚',cs:[
+    {n:'سالیانه حسابان دوازدهم',tag:'حسابان',e:'📐',bg:'#0a1628',p:'۷۵۰,۰۰۰',op:'۱,۲۰۰,۰۰۰',h:'۷۵',st:'۸,۴۰۰'},
+    {n:'سالیانه هندسه دوازدهم',tag:'هندسه',e:'📏',bg:'#0a1a2a',p:'۷۰۰,۰۰۰',h:'۷۰',st:'۶,۸۰۰'},
+    {n:'سالیانه زیست‌شناسی دوازدهم',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۷۵۰,۰۰۰',op:'۱,۱۸۰,۰۰۰',h:'۸۰',st:'۱۱,۲۰۰'},
+    {n:'سالیانه شیمی دوازدهم',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۷۰۰,۰۰۰',h:'۷۰',st:'۷,۴۰۰'},
+    {n:'سالیانه فیزیک دوازدهم',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۷۵۰,۰۰۰',op:'۱,۲۰۰,۰۰۰',h:'۷۵',st:'۸,۸۰۰'},
+    {n:'سالیانه ادبیات فارسی دوازدهم',tag:'فارسی',e:'📝',bg:'#2a1a0a',p:'۶۰۰,۰۰۰',h:'۶۰',st:'۱۴,۲۰۰'},
+    {n:'سالیانه عربی دوازدهم',tag:'عربی',e:'📖',bg:'#2a0a1a',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۱۲,۸۰۰'},
+    {n:'سالیانه زبان انگلیسی دوازدهم',tag:'زبان',e:'🇬🇧',bg:'#0a1a2a',p:'۵۵۰,۰۰۰',h:'۵۰',st:'۱۳,۵۰۰'},
+    {n:'سالیانه ریاضی تجربی دوازدهم',tag:'ریاضی تجربی',e:'🧮',bg:'#0a1628',p:'۷۰۰,۰۰۰',h:'۶۵',st:'۸,۱۰۰'},
+    {n:'سالیانه فیزیک تجربی دوازدهم',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۷۰۰,۰۰۰',h:'۶۵',st:'۷,۶۰۰'},
+    {n:'سالیانه ریاضی و آمار انسانی دوازدهم',tag:'انسانی',e:'📊',bg:'#0a1a2a',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۵,۸۰۰'},
+  ]},
+  {id:'p',n:'پیشرفته',ico:'🚀',cs:[
+    {n:'دوره تست‌های سخت حسابان دوازدهم',tag:'حسابان',e:'🔥',bg:'#2a0a0a',p:'۹۵۰,۰۰۰',op:'۱,۴۵۰,۰۰۰',h:'۸۵',st:'۴,۲۰۰'},
+    {n:'دوره محاسبات سریع حسابان دوازدهم',tag:'حسابان',e:'⚡',bg:'#0a1628',p:'۸۵۰,۰۰۰',h:'۷۵',st:'۳,۸۰۰'},
+    {n:'دوره چالش‌های ریاضی (ترکیبی)',tag:'حسابان',e:'💪',bg:'#1a0a2e',p:'۱,۰۰۰,۰۰۰',op:'۱,۵۵۰,۰۰۰',h:'۹۰',st:'۲,۹۰۰'},
+    {n:'دوره تحلیل نمودارهای فیزیک',tag:'فیزیک',e:'📊',bg:'#1a2a0a',p:'۸۰۰,۰۰۰',h:'۷۰',st:'۳,۴۰۰'},
+    {n:'دوره محاسبات سریع شیمی',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۸۵۰,۰۰۰',h:'۷۵',st:'۳,۲۰۰'},
+    {n:'دوره زیست ترکیبی دوازدهم',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۹۵۰,۰۰۰',op:'۱,۴۵۰,۰۰۰',h:'۸۵',st:'۵,۱۰۰'},
+    {n:'دوره ویژه دستور زبان و آرایه‌های ادبی',tag:'فارسی',e:'📝',bg:'#2a1a0a',p:'۶۰۰,۰۰۰',h:'۵۵',st:'۹,۸۰۰'},
+    {n:'دوره ویژه قواعد و ترجمه عربی',tag:'عربی',e:'📖',bg:'#2a0a1a',p:'۶۰۰,۰۰۰',h:'۵۰',st:'۸,۴۰۰'},
+    {n:'دوره ویژه گرامر و ساختار زبان',tag:'زبان',e:'🇬🇧',bg:'#0a1a2a',p:'۵۵۰,۰۰۰',h:'۴۸',st:'۱۰,۲۰۰'},
+    {n:'دوره جمع‌بندی طلایی کنکور',tag:'کنکور',e:'🏅',bg:'#2a1a0a',p:'۱,۲۰۰,۰۰۰',op:'۱,۸۰۰,۰۰۰',h:'۱۲۰',st:'۱۵,۴۰۰'},
+  ]},
+  {id:'sh',n:'شب امتحان نهایی',ico:'🌙',cs:[
+    {n:'شب امتحان نهایی فارسی دوازدهم',tag:'فارسی',e:'📝',bg:'#2a1a0a',p:'۲۸۰,۰۰۰',h:'۱۵',st:'۱۸,۴۰۰'},
+    {n:'شب امتحان نهایی عربی دوازدهم',tag:'عربی',e:'📖',bg:'#2a0a1a',p:'۲۸۰,۰۰۰',h:'۱۴',st:'۱۶,۲۰۰'},
+    {n:'شب امتحان نهایی زبان دوازدهم',tag:'زبان',e:'🇬🇧',bg:'#0a1a2a',p:'۲۵۰,۰۰۰',h:'۱۲',st:'۱۷,۸۰۰'},
+    {n:'شب امتحان نهایی حسابان',tag:'حسابان',e:'📐',bg:'#0a1628',p:'۳۰۰,۰۰۰',op:'۴۸۰,۰۰۰',h:'۱۶',st:'۱۲,۶۰۰'},
+    {n:'شب امتحان نهایی فیزیک',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۳۰۰,۰۰۰',h:'۱۶',st:'۱۳,۸۰۰'},
+    {n:'شب امتحان نهایی شیمی',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۲۸۰,۰۰۰',h:'۱۴',st:'۱۱,۴۰۰'},
+    {n:'شب امتحان نهایی زیست‌شناسی',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۳۰۰,۰۰۰',op:'۴۸۰,۰۰۰',h:'۱۶',st:'۱۴,۲۰۰'},
+    {n:'شب امتحان نهایی ریاضی تجربی',tag:'ریاضی تجربی',e:'🧮',bg:'#0a1628',p:'۲۸۰,۰۰۰',h:'۱۴',st:'۱۲,۱۰۰'},
+    {n:'شب امتحان نهایی ریاضی انسانی',tag:'انسانی',e:'📊',bg:'#0a1a2a',p:'۲۵۰,۰۰۰',h:'۱۲',st:'۸,۴۰۰'},
+    {n:'شب امتحان نهایی جامعه‌شناسی',tag:'انسانی',e:'🌍',bg:'#0a2a2a',p:'۲۳۰,۰۰۰',h:'۱۱',st:'۷,۸۰۰'},
+    {n:'شب امتحان نهایی فلسفه و منطق',tag:'فلسفه',e:'🧠',bg:'#2a0a2a',p:'۲۳۰,۰۰۰',h:'۱۱',st:'۶,۹۰۰'},
+    {n:'شب امتحان نهایی اقتصاد',tag:'اقتصاد',e:'📈',bg:'#0a2a2a',p:'۲۰۰,۰۰۰',h:'۱۰',st:'۵,۸۰۰'},
+  ]},
+]},
+tiz:{types:[
+  {id:'st7',n:'ششم به هفتم (ورودی سمپاد)',ico:'💎',cs:[
+    {n:'هوش ریاضی و منطقی',tag:'استعداد تحلیلی',e:'🧮',bg:'#0a1628',p:'۴۸۰,۰۰۰',op:'۷۵۰,۰۰۰',h:'۴۵',st:'۳,۸۰۰'},
+    {n:'هوش تصویری و فضایی',tag:'استعداد تحلیلی',e:'🎨',bg:'#1a0a2e',p:'۴۸۰,۰۰۰',h:'۴۲',st:'۳,۲۰۰'},
+    {n:'هوش کلامی و ادبی',tag:'استعداد تحلیلی',e:'📝',bg:'#0a2820',p:'۴۵۰,۰۰۰',h:'۴۰',st:'۲,۸۰۰'},
+    {n:'هوش سرعت و دقت',tag:'مهارت',e:'⚡',bg:'#1a2a0a',p:'۴۰۰,۰۰۰',h:'۳۵',st:'۲,۴۰۰'},
+    {n:'ریاضیات پیشرفته (استعداد تحصیلی)',tag:'استعداد تحصیلی',e:'📐',bg:'#0a1628',p:'۵۰۰,۰۰۰',op:'۷۸۰,۰۰۰',h:'۵۰',st:'۴,۲۰۰'},
+    {n:'علوم تجربی پیشرفته (استعداد تحصیلی)',tag:'استعداد تحصیلی',e:'🔬',bg:'#0a2820',p:'۵۰۰,۰۰۰',h:'۴۸',st:'۳,۶۰۰'},
+  ]},
+  {id:'st10',n:'نهم به دهم (ورودی مدارس برتر)',ico:'🚀',cs:[
+    {n:'ریاضیات جامع سمپاد',tag:'ریاضی',e:'📐',bg:'#0a1628',p:'۶۸۰,۰۰۰',op:'۱,۰۵۰,۰۰۰',h:'۶۵',st:'۳,۴۰۰'},
+    {n:'فیزیکِ حرکت و نیرو (مفهومی)',tag:'فیزیک',e:'⚡',bg:'#1a2a0a',p:'۶۵۰,۰۰۰',h:'۶۰',st:'۳,۱۰۰'},
+    {n:'شیمیِ اتم و پیوند (تحلیلی)',tag:'شیمی',e:'⚗️',bg:'#1a0a2e',p:'۶۵۰,۰۰۰',h:'۵۸',st:'۲,۸۰۰'},
+    {n:'زیست‌شناسیِ ساختار و فرآیند',tag:'زیست',e:'🧬',bg:'#0a2820',p:'۶۵۰,۰۰۰',op:'۱,۰۰۰,۰۰۰',h:'۶۰',st:'۲,۶۰۰'},
+    {n:'استعداد تحلیلی (هوش کنکوری)',tag:'استعداد',e:'🎯',bg:'#2a0a2a',p:'۷۰۰,۰۰۰',h:'۶۵',st:'۲,۴۰۰'},
+    {n:'کارگاه مهارت‌های مطالعه برتر',tag:'مهارت',e:'📚',bg:'#2a1a0a',p:'۵۵۰,۰۰۰',h:'۵۰',st:'۴,۸۰۰'},
+    {n:'زبان انگلیسی پیشرفته High School',tag:'زبان',e:'🇬🇧',bg:'#0a1a2a',p:'۵۵۰,۰۰۰',h:'۵۰',st:'۳,۸۰۰'},
+    {n:'فن بیان و استدلال (ویژه انسانی)',tag:'انسانی',e:'🧠',bg:'#2a0a2a',p:'۵۵۰,۰۰۰',op:'۸۵۰,۰۰۰',h:'۴۸',st:'۲,۲۰۰'},
+  ]},
+]},
+};
+
+let curG=null,curT=null,curC=null,backPage='home';
+let selCap=null,capAns=null;
+let uploadedFile=null;
+let adminOrders=[
+  {id:'#RU-881234',name:'سارا احمدی',phone:'09121234567',course:'سالیانه حسابان دوازدهم',amount:'۷۵۰,۰۰۰',status:'pending',ref:'IR-9987234',date:'۱ ساعت پیش'},
+  {id:'#RU-880921',name:'محمد کریمی',phone:'09351234567',course:'شب امتحان فیزیک',amount:'۳۰۰,۰۰۰',status:'pending',ref:'IR-8823456',date:'۲ ساعت پیش'},
+  {id:'#RU-880645',name:'نیلوفر رحیمی',phone:'09011234567',course:'زیست ترکیبی دوازدهم',amount:'۹۵۰,۰۰۰',status:'pending',ref:'IR-7712345',date:'۳ ساعت پیش'},
+];
+let adminApproved=[{id:'#RU-879999',name:'علی موسوی',course:'سالیانه زیست یازدهم',amount:'۶۵۰,۰۰۰',status:'approved',date:'دیروز'},{id:'#RU-879888',name:'زینب نوری',course:'شب امتحان ریاضی دهم',amount:'۲۲۰,۰۰۰',status:'approved',date:'دیروز'}];
+let adminRejected=[{id:'#RU-878888',name:'رضا فرهادی',course:'دوره هوش تصویری',amount:'۴۸۰,۰۰۰',status:'rejected',reason:'رسید نامعتبر'}];
+
+// ===== NAV =====
+function goTo(p){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById('page-'+p).classList.add('active');window.scrollTo(0,0)}
+function goBack(){goTo(backPage)}
+function showCourses(){goTo('courses');curG=null;curT=null;renderGrades()}
+function showToast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)}
+
+// ===== GRADES =====
+function renderGradeGrid(){document.getElementById('gradeGrid').innerHTML=grades.map(g=>`<div class="g-card" onclick="openGrade('${g.id}')" onmouseenter="ch('card')" onmouseleave="ch('')">${g.badge?`<div class="g-badge">${g.badge}</div>`:''}<span class="g-icon">${g.icon}</span><div class="g-name">${g.name}</div><div class="g-sub">${g.sub}</div></div>`).join('')}
+function renderGrades(){updateBC([{l:'خانه',f:"goTo('home')"},'انتخاب پایه']);document.getElementById('drillContent').innerHTML=`<div class="stag">دوره‌های آموزشی</div><h2 class="sh">پایه‌ات رو <span>انتخاب کن</span></h2><div class="g-grid" style="margin-top:1.5rem">${grades.map(g=>`<div class="g-card" onclick="openGrade('${g.id}')" onmouseenter="ch('card')" onmouseleave="ch('')">${g.badge?`<div class="g-badge">${g.badge}</div>`:''}<span class="g-icon">${g.icon}</span><div class="g-name">${g.name}</div><div class="g-sub">${g.sub}</div></div>`).join('')}</div>`}
+function openGrade(gid){curG=gid;const g=grades.find(x=>x.id===gid),d=cdb[gid];if(!d)return;goTo('courses');updateBC([{l:'خانه',f:"goTo('home')"},{l:'پایه‌ها',f:'renderGrades()'},g.name]);document.getElementById('drillContent').innerHTML=`<div class="stag">${g.name}</div><h2 class="sh">نوع دوره رو <span>انتخاب کن</span></h2><div class="t-grid" style="margin-top:1.5rem">${d.types.map(t=>`<div class="t-card" onclick="openType('${gid}','${t.id}')" onmouseenter="ch('card')" onmouseleave="ch('')"><div class="tc-ico">${t.ico}</div><div class="tc-n">${t.n}</div><div class="tc-c">${t.cs.length} دوره</div></div>`).join('')}</div>`}
+function openType(gid,tid){curG=gid;curT=tid;const g=grades.find(x=>x.id===gid),t=cdb[gid].types.find(x=>x.id===tid);goTo('courses');updateBC([{l:'خانه',f:"goTo('home')"},{l:'پایه‌ها',f:'renderGrades()'},{l:g.name,f:`openGrade('${gid}')`},t.n]);document.getElementById('drillContent').innerHTML=`<div class="stag">${g.name} — ${t.n}</div><h2 class="sh">دوره‌ات رو <span>انتخاب کن</span></h2><div class="c-grid" style="margin-top:1.5rem">${t.cs.map((c,i)=>`<div class="c-card" onclick="openCourse('${gid}','${tid}',${i})" onmouseenter="ch('card')" onmouseleave="ch('')"><div class="c-img" style="background:${c.bg||'#0a1628'}">${c.e||'📚'}</div><div class="c-body"><div class="c-tag">${c.tag||''}</div><div class="c-name">${c.n}</div><div class="c-meta"><span>⏱ ${c.h} ساعت</span><span>👥 ${c.st}</span></div><div class="c-foot"><div class="c-price">${c.op?`<span class="old">${c.op}</span>`:''} ${c.p} تومان</div><button class="c-btn">مشاهده</button></div></div></div>`).join('')}</div>`}
+function openCourse(gid,tid,idx){curG=gid;curT=tid;curC=idx;backPage='courses';const g=grades.find(x=>x.id===gid),t=cdb[gid].types.find(x=>x.id===tid),c=t.cs[idx];goTo('detail');document.getElementById('dImg').innerHTML=c.e||'📚';document.getElementById('dImg').style.background=c.bg||'#0a1628';document.getElementById('dTag').textContent=c.tag||'';document.getElementById('dTitle').textContent=c.n;document.getElementById('dMeta').innerHTML=`<span>⏱ ${c.h} ساعت</span><span>👥 ${c.st} دانشجو</span><span>★ <strong>4.8</strong></span><span>🏆 گواهی‌نامه</span>`;document.getElementById('dDesc').textContent=`دوره ${c.n} یکی از جامع‌ترین دوره‌های آموزشی RANKUP Academy است. تمام مباحث مهم و کنکوری به شکل کاملاً عملی با تکنیک‌های اثبات‌شده تدریس می‌شود.`;document.getElementById('dSyl').innerHTML=['مفاهیم پایه و مروری','مباحث اصلی دوره','تست‌های آزمایشی','جمع‌بندی و تکنیک‌ها','سوالات سطح کنکور'].map(s=>`<div class="syl-item"><span class="syl-t">${s}</span><span class="syl-d">۱۰ ویدئو</span></div>`).join('');document.getElementById('dRv').innerHTML=[{n:'سارا محمدی',t:'خیلی عالی! رتبه‌ام ۲۰۰ تا بهتر شد',r:'★★★★★'},{n:'علی رضایی',t:'استاد خوب توضیح می‌ده، همه چیز واضحه',r:'★★★★★'},{n:'مریم حسینی',t:'بهترین دوره‌ای که خریدم',r:'★★★★☆'}].map(rv=>`<div class="rv-card"><div class="rv-stars">${rv.r}</div><div class="rv-txt">${rv.t}</div><div class="rv-auth"><div class="rv-av">😊</div><span>${rv.n}</span></div></div>`).join('');document.getElementById('pbPrice').textContent=c.p+' تومان';document.getElementById('pbOld').textContent=c.op?c.op+' تومان':'';if(c.op){document.getElementById('pbDisc').style.display='inline-block';document.getElementById('pbDisc').textContent='🔥 تخفیف ویژه'}window._cc={name:c.n,price:c.p,icon:c.e||'📚'}}
+
+// ===== PAYMENT =====
+function goToPay(){if(!window._cc)return;const c=window._cc;goTo('pay');document.getElementById('payAmt').textContent=c.price+' تومان';document.getElementById('payIco').textContent=c.icon;document.getElementById('payNm').textContent=c.name;document.getElementById('payPr').textContent=c.price+' تومان';document.getElementById('payTot').textContent=c.price+' تومان'}
+function handleFile(inp){const f=inp.files[0];if(!f)return;uploadedFile=f;document.getElementById('rpNm').textContent=f.name;document.getElementById('rpSz').textContent=(f.size/1024).toFixed(0)+' KB';document.getElementById('recPrev').style.display='flex';document.getElementById('upZone').style.display='none'}
+function removeFile(){uploadedFile=null;document.getElementById('recPrev').style.display='none';document.getElementById('recFile').value='';document.getElementById('upZone').style.display='block'}
+function submitPay(){const n=document.getElementById('pName').value.trim(),p=document.getElementById('pPhone').value.trim(),r=document.getElementById('pRef').value.trim();if(!n||!p||!r){showToast('⚠️ همه فیلدها را پر کنید');return}if(!uploadedFile){showToast('⚠️ تصویر رسید را بارگذاری کنید');return}const oid='#RU-'+Date.now().toString().slice(-6);const c=window._cc||{name:'دوره',price:'---'};adminOrders.unshift({id:oid,name:n,phone:p,course:c.name,amount:c.price,status:'pending',ref:r,date:'همین الان'});renderAdminOrders();goTo('wait');document.getElementById('wOId').textContent=oid;document.getElementById('wCN').textContent=c.name;document.getElementById('wAmt').textContent=c.price+' تومان'}
+function applyCoupon(){const v=document.getElementById('cupI').value.trim().toUpperCase();if(v==='RANKUP20'||v==='RANKUP'){document.getElementById('cupI').style.borderColor='#22c55e';document.getElementById('cupI').value='✅ کد تخفیف اعمال شد!'}else{document.getElementById('cupI').style.borderColor='#ef4444'}}
+
+// ===== BREADCRUMB =====
+function updateBC(parts){document.getElementById('bc').innerHTML=parts.map((p,i)=>{if(i===parts.length-1)return`<span style="color:var(--text);font-weight:600">${typeof p==='object'?p.l:p}</span>`;const item=typeof p==='object'?p:{l:p,f:null};return`<span onclick="${item.f||''}" ${item.f?'style="cursor:pointer"':''}>${item.l}</span><span class="sep">›</span>`}).join('')}
+
+// ===== DETAIL TABS =====
+function swDT(btn,id){document.querySelectorAll('.dtb').forEach(t=>t.classList.remove('on'));document.querySelectorAll('.dtc').forEach(t=>t.classList.remove('on'));btn.classList.add('on');document.getElementById('dtc-'+id).classList.add('on')}
+
+// ===== DASHBOARD =====
+function swDash(btn,tab){document.querySelectorAll('.dm-i').forEach(i=>i.classList.remove('on'));btn.classList.add('on');['courses','certs','activity','settings'].forEach(t=>document.getElementById('dashTab-'+t).style.display=t===tab?'block':'none')}
+
+// ===== ADMIN =====
+function renderAdminOrders(){document.getElementById('ordBody').innerHTML=adminOrders.length?adminOrders.map(o=>`<div class="ot-row"><span style="font-size:.75rem;font-weight:700">${o.id}</span><span>${o.name}<br><span style="font-size:.72rem;color:var(--muted)">${o.phone||''}</span></span><span style="font-size:.78rem">${o.course}</span><span style="font-weight:700">${o.amount}</span><span><div class="sp sp-pend">در انتظار</div></span><span><div class="ab-g"><button class="ab ab-ok" onclick="appOrd('${o.id}')">تأیید</button><button class="ab ab-no" onclick="rejOrd('${o.id}')">رد</button><button class="ab ab-v" onclick="viewOrd('${o.id}')">جزئیات</button></div></span></div>`).join(''):`<div style="padding:2rem;text-align:center;color:var(--muted)">سفارش در انتظار وجود ندارد ✅</div>`;document.getElementById('appBody').innerHTML=adminApproved.map(o=>`<div class="ot-row"><span style="font-size:.75rem">${o.id}</span><span>${o.name}</span><span style="font-size:.78rem">${o.course}</span><span>${o.amount}</span><span><div class="sp sp-ok">تأیید شد</div></span><span style="font-size:.78rem;color:var(--muted)">${o.date}</span></div>`).join('');document.getElementById('rejBody').innerHTML=adminRejected.map(o=>`<div class="ot-row"><span style="font-size:.75rem">${o.id}</span><span>${o.name}</span><span style="font-size:.78rem">${o.course}</span><span>${o.amount}</span><span><div class="sp sp-no">رد شد</div></span><span style="font-size:.78rem;color:#dc2626">${o.reason||'-'}</span></div>`).join('')}
+function appOrd(id){const i=adminOrders.findIndex(o=>o.id===id);if(i<0)return;const o=adminOrders.splice(i,1)[0];o.status='approved';o.date='همین الان';adminApproved.unshift(o);renderAdminOrders();showToast('✅ دوره برای کاربر فعال شد!')}
+function rejOrd(id){const i=adminOrders.findIndex(o=>o.id===id);if(i<0)return;const o=adminOrders.splice(i,1)[0];o.status='rejected';o.reason='رد شده توسط مدیر';adminRejected.unshift(o);renderAdminOrders();showToast('❌ سفارش رد شد')}
+function viewOrd(id){const o=adminOrders.find(x=>x.id===id)||adminApproved.find(x=>x.id===id)||adminRejected.find(x=>x.id===id);if(!o)return;document.getElementById('mo-title').textContent='جزئیات سفارش '+o.id;document.getElementById('mo-body').innerHTML=`<div style="display:flex;flex-direction:column;gap:.7rem;font-size:.88rem">${[['نام',o.name],['موبایل',o.phone||'-'],['دوره',o.course],['مبلغ',o.amount+' تومان'],['کد پیگیری',o.ref||'-'],['تاریخ',o.date]].map(([l,v])=>`<div style="display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--border)"><span style="color:var(--muted)">${l}</span><strong>${v}</strong></div>`).join('')}<div style="background:var(--surface);border:1.5px dashed var(--border);border-radius:9px;padding:1.3rem;text-align:center;margin-top:.5rem"><div style="font-size:2.5rem;margin-bottom:.4rem">🖼️</div><div style="font-size:.82rem;color:var(--muted)">تصویر رسید پرداخت</div></div>${o.status==='pending'?`<div style="display:flex;gap:.7rem;margin-top:.5rem"><button class="ab ab-ok" style="flex:1;padding:.65rem;font-size:.85rem" onclick="appOrd('${o.id}');closeMo()">✅ تأیید و فعال‌سازی</button><button class="ab ab-no" style="flex:1;padding:.65rem;font-size:.85rem" onclick="rejOrd('${o.id}');closeMo()">❌ رد سفارش</button></div>`:''}</div>`;document.getElementById('mo').classList.add('open')}
+function closeMo(){document.getElementById('mo').classList.remove('open')}
+function swAdm(btn,tab){document.querySelectorAll('.adm-mi').forEach(i=>i.classList.remove('on'));btn.classList.add('on');['orders','approved','rejected'].forEach(t=>document.getElementById('admTab-'+t).style.display=t===tab?'block':'none')}
+
+// ===== AUTH =====
+function genCaptcha(){const a=Math.floor(Math.random()*20)+1,b=Math.floor(Math.random()*20)+1,ops=['+','-','×'],op=ops[Math.floor(Math.random()*ops.length)];let ans=op==='+'?a+b:op==='-'?a-b:a*b;capAns=ans;const wrongs=new Set([ans]);while(wrongs.size<4)wrongs.add(ans+Math.floor(Math.random()*10)-5);const opts=[...wrongs].sort(()=>Math.random()-.5);document.getElementById('capQ').innerHTML=`<span>${a}</span> ${op} <span>${b}</span> = ?`;document.getElementById('capOpts').innerHTML=opts.map(o=>`<div class="cap-opt" onclick="selectCap(this,${o})">${o}</div>`).join('');selCap=null}
+function selectCap(el,v){document.querySelectorAll('.cap-opt').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');selCap=v}
+function loginStep1(){const p=document.getElementById('lPhone').value.trim();if(!p){showToast('⚠️ شماره موبایل را وارد کنید');return}if(selCap!==capAns){showToast('⚠️ جواب کپچا اشتباه است!');genCaptcha();selCap=null;return}document.getElementById('lPhoneShow').textContent=p;buildOTP('lotpGrid');startTimer('lTimer');document.getElementById('lstep1').classList.remove('on');document.getElementById('lstep2').classList.add('on');document.getElementById('ls1').classList.remove('on');document.getElementById('ls1').classList.add('done');document.getElementById('ls2').classList.add('on')}
+function loginStep2(){const code=getOTP('lotpGrid');if(code.length<6){showToast('⚠️ کد ۶ رقمی را وارد کنید');return}document.getElementById('lstep2').classList.remove('on');document.getElementById('lstep3').classList.add('on');document.getElementById('ls2').classList.remove('on');document.getElementById('ls2').classList.add('done');document.getElementById('ls3').classList.add('on')}
+function bioDone(){const r=document.getElementById('bioRing');r.classList.add('done');r.innerHTML='✅';setTimeout(()=>{goTo('dashboard');showToast('🎉 ورود موفقیت‌آمیز!')},800)}
+function bioPIN(){const pin=prompt('کد PIN ۴ رقمی خود را وارد کنید:');if(pin&&pin.length===4)bioDone();else showToast('⚠️ PIN اشتباه است')}
+function regStep1(){const fn=document.getElementById('rFn').value.trim(),ln=document.getElementById('rLn').value.trim(),ph=document.getElementById('rPhone').value.trim(),p1=document.getElementById('rPass').value,p2=document.getElementById('rPass2').value;if(!fn||!ln||!ph){showToast('⚠️ اطلاعات ضروری را وارد کنید');return}if(p1.length<8){showToast('⚠️ رمز عبور حداقل ۸ کاراکتر باشد');return}if(p1!==p2){showToast('⚠️ رمزهای عبور مطابقت ندارند');return}buildOTP('rotpGrid');startTimer('rTimer');document.getElementById('rstep1').classList.remove('on');document.getElementById('rstep2').classList.add('on');document.getElementById('rs1').classList.remove('on');document.getElementById('rs1').classList.add('done');document.getElementById('rs2').classList.add('on')}
+function regStep2(){const code=getOTP('rotpGrid');if(code.length<6){showToast('⚠️ کد را وارد کنید');return}document.getElementById('rstep2').classList.remove('on');document.getElementById('rstep3').classList.add('on');document.getElementById('rs2').classList.remove('on');document.getElementById('rs2').classList.add('done');document.getElementById('rs3').classList.add('on')}
+function regStep3(){const nid=document.getElementById('rNid').value.trim(),bd=document.getElementById('rBd').value.trim();if(!nid||!bd){showToast('⚠️ اطلاعات هویتی را کامل کنید');return}document.getElementById('rstep3').classList.remove('on');document.getElementById('rstep4').classList.add('on');document.getElementById('rs3').classList.remove('on');document.getElementById('rs3').classList.add('done');document.getElementById('rs4').classList.add('on')}
+function checkPass(inp){const v=inp.value;let s=0;if(v.length>=8)s++;if(/[A-Z]/.test(v))s++;if(/[0-9]/.test(v))s++;if(/[^A-Za-z0-9]/.test(v))s++;const f=document.getElementById('sFill'),t=document.getElementById('sTxt');const levels=[['0%','',''],['25%','#ef4444','ضعیف'],['50%','#f59e0b','متوسط'],['75%','#22c55e','خوب'],['100%','#16a34a','عالی']];f.style.width=levels[s][0];f.style.background=levels[s][1];t.textContent=levels[s][2];t.style.color=levels[s][1]}
+function buildOTP(id){const g=document.getElementById(id);g.innerHTML='';for(let i=0;i<6;i++){const inp=document.createElement('input');inp.className='otp-inp';inp.maxLength=1;inp.type='text';inp.inputMode='numeric';inp.addEventListener('input',e=>{if(e.target.value&&i<5)g.children[i+1].focus()});inp.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!e.target.value&&i>0)g.children[i-1].focus()});g.appendChild(inp)}g.children[0].focus()}
+function getOTP(id){return[...document.getElementById(id).children].map(x=>x.value).join('')}
+function startTimer(id){let s=120;const el=document.getElementById(id);const t=setInterval(()=>{s--;el.textContent=`0${Math.floor(s/60)}:${(s%60).toString().padStart(2,'0')}`;if(s<=0){clearInterval(t);el.parentElement.innerHTML='<span style="color:var(--p);cursor:pointer" onclick="showToast(\'کد مجدداً ارسال شد\')">ارسال مجدد</span>'}},1000)}
+
+// ===== CURSOR =====
+const cur=document.getElementById('cur'),cur2=document.getElementById('cur2');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur2.style.left=mx+'px';cur2.style.top=my+'px'});
+function animC(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cur.style.left=rx+'px';cur.style.top=ry+'px';requestAnimationFrame(animC)}
+animC();
+function ch(t){document.body.classList.remove('ch-card','ch-btn','ch-link');if(t)document.body.classList.add('ch-'+t)}
+document.querySelectorAll('button,a').forEach(el=>{el.addEventListener('mouseenter',()=>ch('btn'));el.addEventListener('mouseleave',()=>ch(''))});
+
+// ===== SCROLL =====
+window.addEventListener('scroll',()=>{const p=window.scrollY/(document.body.scrollHeight-window.innerHeight)*100;document.getElementById('sp').style.width=p+'%'});
+
+// ===== THEME =====
+function setT(t){document.body.className=t==='main'?'':'t-'+t;document.querySelectorAll('.tb').forEach(b=>b.classList.toggle('on',b.dataset.t===t));try{localStorage.setItem('ru_theme',t)}catch(e){}}
+(function(){try{const t=localStorage.getItem('ru_theme');if(t&&t!=='main')setT(t)}catch(e){}})();
+
+// ===== UPLOAD DRAG =====
+const uz=document.getElementById('upZone');
+if(uz){uz.addEventListener('dragover',e=>{e.preventDefault();uz.classList.add('drag')});uz.addEventListener('dragleave',()=>uz.classList.remove('drag'));uz.addEventListener('drop',e=>{e.preventDefault();uz.classList.remove('drag');const f=e.dataTransfer.files[0];if(f){const fi=document.getElementById('recFile');const dt=new DataTransfer();dt.items.add(f);fi.files=dt.files;handleFile(fi)}})}
+
+// ===== PARTICLES =====
+function makeParticles(){const h=document.getElementById('heroSec');if(!h)return;for(let i=0;i<15;i++){const p=document.createElement('div');const sz=Math.random()*7+2;p.style.cssText=`position:absolute;width:${sz}px;height:${sz}px;background:var(--p);border-radius:50%;left:${Math.random()*100}%;bottom:-10px;opacity:${Math.random()*.3+.1};animation:particleUp ${Math.random()*12+8}s linear ${Math.random()*8}s infinite;pointer-events:none`;h.appendChild(p)}}
+const ps=document.createElement('style');ps.textContent='@keyframes particleUp{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-110vh) rotate(720deg)}}';document.head.appendChild(ps);
+
+// ===== INIT =====
+renderGradeGrid();
+genCaptcha();
+renderAdminOrders();
+makeParticles();
+</script>
+</body>
+</html>
